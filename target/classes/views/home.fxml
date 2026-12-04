@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.shape.SVGPath?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="578.0" prefWidth="999.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="lk.ijse.hms77.controller.HomeController">
+   <children>
+      <StackPane layoutX="-1.0" prefHeight="47.0" prefWidth="1000.0" style="-fx-background-color: #546E7A;">
+         <children>
+            <Text fill="#fbf5f5" strokeType="OUTSIDE" strokeWidth="0.0" text="Dashboard">
+               <font>
+                  <Font name="Arial Bold" size="18.0" />
+               </font>
+            </Text>
+         </children>
+      </StackPane>
+      <VBox layoutY="47.0" prefHeight="533.0" prefWidth="189.0" spacing="6.0" style="-fx-background-color: #2c3e50;">
+         <children>
+            <Button fx:id="homeNavBtn" alignment="CENTER_LEFT" graphicTextGap="12.0" mnemonicParsing="false" onAction="#navigateToDashboard" prefHeight="38.0" prefWidth="169.0" style="-fx-background-color: #34495e; -fx-cursor: hand; -fx-padding: 0 0 0 15;" text="Dashboard" textFill="#fbf4f4">
+               <font>
+                  <Font name="System Bold" size="12.0" />
+               </font>
+               <graphic>
+                  <SVGPath content="M3 13h8V3H3v10zm0 8h8v-6H3v6zm10 0h8V11h-8v10zm0-18v6h8V3h-8z" fill="#fbf4f4" />
+               </graphic>
+            </Button>
+            <Button fx:id="customerNavBtn" alignment="CENTER_LEFT" graphicTextGap="12.0" mnemonicParsing="false" onAction="#navigateToCustomers" prefHeight="38.0" prefWidth="169.0" style="-fx-background-color: #34495e; -fx-cursor: hand; -fx-padding: 0 0 0 15;" text="Customers" textFill="#fbf4f4">
+               <font>
+                  <Font name="System Bold" size="12.0" />
+               </font>
+               <graphic>
+                  <SVGPath content="M16 11c1.66 0 2.99-1.34 2.99-3S17.66 5 16 5c-1.66 0-3 1.34-3 3s1.34 3 3 3zm-8 0c1.66 0 2.99-1.34 2.99-3S9.66 5 8 5C6.34 5 5 6.34 5 8s1.34 3 3 3zm0 2c-2.33 0-7 1.17-7 3.5V19h14v-2.5c0-2.33-4.67-3.5-7-3.5zm8 0c-.29 0-.62.02-.97.05 1.16.84 1.97 1.97 1.97 3.45V19h6v-2.5c0-2.33-4.67-3.5-7-3.5z" fill="#fbf4f4" />
+               </graphic>
+            </Button>
+            <Button fx:id="roomNavBtn" alignment="CENTER_LEFT" graphicTextGap="12.0" mnemonicParsing="false" onAction="#navigateToRooms" prefHeight="38.0" prefWidth="169.0" style="-fx-background-color: #34495e; -fx-cursor: hand; -fx-padding: 0 0 0 15;" text="Rooms" textFill="#fbf4f4">
+               <font>
+                  <Font name="System Bold" size="12.0" />
+               </font>
+               <graphic>
+                  <SVGPath content="M7 13c1.66 0 3-1.34 3-3S8.66 7 7 7s-3 1.34-3 3 1.34 3 3 3zm12-6h-8v7H3V5H1v15h2v-3h18v3h2v-9c0-2.21-1.79-4-4-4z" fill="#fbf4f4" />
+               </graphic>
+            </Button>
+            <Button fx:id="reservationNavBtn" alignment="CENTER_LEFT" graphicTextGap="12.0" mnemonicParsing="false" onAction="#navigateToReservations" prefHeight="38.0" prefWidth="169.0" style="-fx-background-color: #34495e; -fx-cursor: hand; -fx-padding: 0 0 0 15;" text="Reservation" textFill="#fbf4f4">
+               <font>
+                  <Font name="System Bold" size="12.0" />
+               </font>
+               <graphic>
+                  <SVGPath content="M17 12h-5v5h5v-5zM16 1v2H8V1H6v2H5c-1.11 0-1.99.9-1.99 2L3 19c0 1.1.89 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2h-1V1h-2zm3 18H5V8h14v11z" fill="#fbf4f4" />
+               </graphic>
+            </Button>
+            <Button fx:id="paymentNavBtn" alignment="CENTER_LEFT" graphicTextGap="12.0" mnemonicParsing="false" onAction="#navigateToPayments" prefHeight="38.0" prefWidth="169.0" style="-fx-background-color: #34495e; -fx-cursor: hand; -fx-padding: 0 0 0 15;" text="Payment" textFill="#fbf4f4">
+               <font>
+                  <Font name="System Bold" size="12.0" />
+               </font>
+               <graphic>
+                  <SVGPath content="M20 4H4c-1.11 0-1.99.89-1.99 2L2 18c0 1.11.89 2 2 2h16c1.11 0 2-.89 2-2V6c0-1.11-.89-2-2-2zm0 14H4v-6h16v6zm0-10H4V6h16v2z" fill="#fbf4f4" />
+               </graphic>
+            </Button>
+            <Button fx:id="staffNavBtn" alignment="CENTER_LEFT" graphicTextGap="12.0" mnemonicParsing="false" onAction="#navigateToStaff" prefHeight="38.0" prefWidth="169.0" style="-fx-background-color: #34495e; -fx-cursor: hand; -fx-padding: 0 0 0 15;" text="Staff" textFill="#fbf4f4">
+               <font>
+                  <Font name="System Bold" size="12.0" />
+               </font>
+               <graphic>
+                  <SVGPath content="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 3c1.66 0 3 1.34 3 3s-1.34 3-3 3-3-1.34-3-3 1.34-3 3-3zm0 14.2c-2.5 0-4.71-1.28-6-3.22.03-1.99 4-3.08 6-3.08 1.99 0 5.97 1.09 6 3.08-1.29 1.94-3.5 3.22-6 3.22z" fill="#fbf4f4" />
+               </graphic>
+            </Button>
+            <Button fx:id="serviceNavBtn" alignment="CENTER_LEFT" graphicTextGap="12.0" mnemonicParsing="false" onAction="#navigateToServices" prefHeight="38.0" prefWidth="169.0" style="-fx-background-color: #34495e; -fx-cursor: hand; -fx-padding: 0 0 0 15;" text="Service" textFill="#fbf4f4">
+               <font>
+                  <Font name="System Bold" size="12.0" />
+               </font>
+               <graphic>
+                  <SVGPath content="M22.7 19l-9.1-9.1c.9-2.3.4-5-1.5-6.9-2-2-5-2.4-7.4-1.3L9 6 6 9 1.6 4.7C.4 7.1.9 10.1 2.9 12.1c1.9 1.9 4.6 2.4 6.9 1.5l9.1 9.1c.4.4 1 .4 1.4 0l2.3-2.3c.5-.4.5-1.1.1-1.4z" fill="#fbf4f4" />
+               </graphic>
+            </Button>
+            <Button fx:id="serviceUsageNavBtn" alignment="CENTER_LEFT" graphicTextGap="12.0" mnemonicParsing="false" onAction="#navigateToServiceUsage" prefHeight="38.0" prefWidth="169.0" style="-fx-background-color: #34495e; -fx-cursor: hand; -fx-padding: 0 0 0 15;" text="Service Usage" textFill="#fbf4f4">
+               <font>
+                  <Font name="System Bold" size="12.0" />
+               </font>
+               <graphic>
+                  <SVGPath content="M13 3c-4.97 0-9 4.03-9 9H1l3.89 3.89.07.14L9 12H6c0-3.87 3.13-7 7-7s7 3.13 7 7-3.13 7-7 7c-1.93 0-3.68-.79-4.94-2.06l-1.42 1.42C8.27 19.99 10.51 21 13 21c4.97 0 9-4.03 9-9s-4.03-9-9-9zm-1 5v5l4.28 2.54.72-1.21-3.5-2.08V8H12z" fill="#fbf4f4" />
+               </graphic>
+            </Button>
+            <Button fx:id="inventoryNavBtn" alignment="CENTER_LEFT" graphicTextGap="12.0" mnemonicParsing="false" onAction="#navigateToInventory" prefHeight="38.0" prefWidth="169.0" style="-fx-background-color: #34495e; -fx-cursor: hand; -fx-padding: 0 0 0 15;" text="Inventory" textFill="#fbf4f4">
+               <font>
+                  <Font name="System Bold" size="12.0" />
+               </font>
+               <graphic>
+                  <SVGPath content="M20 2H4c-1 0-2 .9-2 2v3.01c0 .72.43 1.34 1 1.69V20c0 1.1 1.1 2 2 2h14c.9 0 2-.9 2-2V8.7c.57-.35 1-.97 1-1.69V4c0-1.1-1-2-2-2zm-5 12H9v-2h6v2zm5-7H4V4h16v3z" fill="#fbf4f4" />
+               </graphic>
+            </Button>
+            <Button fx:id="invoiceNavBtn" alignment="CENTER_LEFT" graphicTextGap="12.0" mnemonicParsing="false" onAction="#navigateToInvoices" prefHeight="38.0" prefWidth="169.0" style="-fx-background-color: #34495e; -fx-cursor: hand; -fx-padding: 0 0 0 15;" text="Invoice" textFill="#fbf4f4">
+               <font>
+                  <Font name="System Bold" size="12.0" />
+               </font>
+               <graphic>
+                  <SVGPath content="M18 17H6v-2h12v2zm0-4H6v-2h12v2zm0-4H6V7h12v2zM3 22l1.5-1.5L6 22l1.5-1.5L9 22l1.5-1.5L12 22l1.5-1.5L15 22l1.5-1.5L18 22l1.5-1.5L21 22V2l-1.5 1.5L18 2l-1.5 1.5L15 2l-1.5 1.5L12 2l-1.5 1.5L9 2 7.5 3.5 6 2 4.5 3.5 3 2v20z" fill="#fbf4f4" />
+               </graphic>
+            </Button>
+            <Button fx:id="logoutBtn" alignment="CENTER_LEFT" graphicTextGap="12.0" mnemonicParsing="false" onAction="#logout" prefHeight="38.0" prefWidth="169.0" style="-fx-background-color: #c0392b; -fx-cursor: hand; -fx-padding: 0 0 0 15;" text="Logout" textFill="#fbf4f4">
+               <font>
+                  <Font name="System Bold" size="12.0" />
+               </font>
+               <graphic>
+                  <SVGPath content="M17 7l-1.41 1.41L18.17 11H8v2h10.17l-2.58 2.58L17 17l5-5zM4 5h8V3H4c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h8v-2H4V5z" fill="#fbf4f4" />
+               </graphic>
+               <VBox.margin>
+                  <Insets top="20.0" />
+               </VBox.margin>
+            </Button>
+         </children>
+         <padding>
+            <Insets bottom="15.0" left="10.0" right="10.0" top="15.0" />
+         </padding>
+      </VBox>
+      <Label layoutX="351.0" layoutY="298.0" text="Welcome to Pravin Hotel Management System">
+         <font>
+            <Font name="System Bold" size="22.0" />
+         </font>
+      </Label>
+      <ImageView fitHeight="119.0" fitWidth="183.0" layoutX="507.0" layoutY="170.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../images/16_hoome_cook.jpg" />
+         </image>
+      </ImageView>
+   </children>
+</AnchorPane>

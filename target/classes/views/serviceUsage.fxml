@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="578.0" prefWidth="999.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="lk.ijse.hms77.controller.ServiceUsageController">
+   <children>
+      <StackPane prefHeight="49.0" prefWidth="999.0" style="-fx-background-color: #546E7A;">
+         <children>
+            <Text fill="#fbf5f5" strokeType="OUTSIDE" strokeWidth="0.0" text="Service Usage Management">
+               <font>
+                  <Font name="Arial Bold" size="18.0" />
+               </font>
+            </Text>
+             <Button fx:id="mainMenuBtn" mnemonicParsing="false" onAction="#clickMainMenuBtn" prefHeight="30.0" prefWidth="100.0" style="-fx-background-color: #2c3e50; -fx-background-radius: 8px; -fx-cursor: hand;" text="Main Menu" textFill="WHITE" StackPane.alignment="CENTER_LEFT">
+               <font>
+                  <Font name="System Bold" size="12.0" />
+               </font>
+               <StackPane.margin>
+                  <Insets left="10.0" />
+               </StackPane.margin>
+            </Button>
+         </children>
+      </StackPane>
+      <AnchorPane layoutX="217.0" layoutY="106.0" prefHeight="217.0" prefWidth="605.0" style="-fx-background-color: dbeafe; -fx-background-radius: 15px;">
+         <children>
+            <VBox layoutX="33.0" layoutY="15.0" prefHeight="49.0" prefWidth="171.0">
+               <children>
+                  <Text strokeType="OUTSIDE" strokeWidth="0.0" text="Service Usage ID" />
+                  <TextField fx:id="serviceUsageIdTextField" onKeyPressed="#pressSearchServiceUsage" prefHeight="26.0" prefWidth="182.0" style="-fx-border-color: #2563Eb;" />
+               </children>
+            </VBox>
+            <VBox layoutX="216.0" layoutY="14.0" prefHeight="49.0" prefWidth="171.0">
+               <children>
+                  <Text strokeType="OUTSIDE" strokeWidth="0.0" text="Service ID" />
+                  <TextField fx:id="serviceIdTextField" prefHeight="26.0" prefWidth="182.0" style="-fx-border-color: #2563Eb;" />
+               </children>
+            </VBox>
+            <VBox layoutX="216.0" layoutY="74.0" prefHeight="49.0" prefWidth="171.0">
+               <children>
+                  <Text strokeType="OUTSIDE" strokeWidth="0.0" text="Quantity" />
+                  <TextField fx:id="serviceUsageQuantityTextField" prefHeight="26.0" prefWidth="182.0" style="-fx-border-color: #2563Eb;" />
+               </children>
+            </VBox>
+            <VBox layoutX="397.0" layoutY="74.0" prefHeight="49.0" prefWidth="171.0">
+               <children>
+                  <Text strokeType="OUTSIDE" strokeWidth="0.0" text="Total Amount" />
+                  <TextField fx:id="serviceUsageTotalAmountTextField" prefHeight="26.0" prefWidth="182.0" style="-fx-border-color: #2563Eb;" />
+               </children>
+            </VBox>
+            <HBox alignment="CENTER" layoutX="128.0" layoutY="135.0" prefHeight="36.0" prefWidth="355.0">
+               <children>
+                  <Button fx:id="serviceUsageSaveBtn" mnemonicParsing="false" onAction="#clickSaveServiceUsageBtn" prefHeight="36.0" prefWidth="68.0" style="-fx-background-color: #2563Eb; -fx-background-radius: 10px; -fx-cursor: hand;" text="Save" textFill="WHITE">
+                     <HBox.margin>
+                        <Insets bottom="2.0" left="2.0" right="2.0" top="2.0" />
+                     </HBox.margin>
+                  </Button>
+                  <Button fx:id="serviceUsageUpdateBtn" mnemonicParsing="false" onAction="#clickUpdateServiceUsageBtn" prefHeight="36.0" prefWidth="68.0" style="-fx-background-color: green; -fx-background-radius: 10px; -fx-cursor: hand;" text="Update" textFill="WHITE">
+                     <HBox.margin>
+                        <Insets bottom="2.0" left="2.0" right="2.0" top="2.0" />
+                     </HBox.margin>
+                  </Button>
+                  <Button fx:id="customerDeleteBtn" mnemonicParsing="false" onAction="#clickDeleteServiceUsageBtn" prefHeight="36.0" prefWidth="68.0" style="-fx-background-color: red; -fx-background-radius: 10px; -fx-cursor: hand;" text="Delete" textFill="WHITE">
+                     <HBox.margin>
+                        <Insets bottom="2.0" left="2.0" right="2.0" top="2.0" />
+                     </HBox.margin>
+                  </Button>
+                  <Button fx:id="customerResetBtn" mnemonicParsing="false" onAction="#clickResetServiceUsageBtn" prefHeight="36.0" prefWidth="68.0" style="-fx-background-color: yellow; -fx-background-radius: 10px; -fx-cursor: hand;" text="Reset" textFill="#ff7b00">
+                     <HBox.margin>
+                        <Insets bottom="2.0" left="2.0" right="2.0" top="2.0" />
+                     </HBox.margin>
+                  </Button>
+                  <Button fx:id="customerPrintBtn" mnemonicParsing="false" onAction="#clickPrintServiceUsageBtn" prefHeight="36.0" prefWidth="68.0" style="-fx-background-color: purple; -fx-background-radius: 10px; -fx-cursor: hand;" text="Print" textFill="WHITE">
+                     <HBox.margin>
+                        <Insets bottom="2.0" left="2.0" right="2.0" top="2.0" />
+                     </HBox.margin>
+                  </Button>
+               </children>
+            </HBox>
+            <VBox layoutX="398.0" layoutY="14.0" prefHeight="49.0" prefWidth="171.0">
+               <children>
+                  <Text strokeType="OUTSIDE" strokeWidth="0.0" text="Customer ID" />
+                  <TextField fx:id="customerIdTextField" prefHeight="26.0" prefWidth="182.0" style="-fx-border-color: #2563Eb;" />
+               </children>
+            </VBox>
+            <VBox layoutX="33.0" layoutY="74.0" prefHeight="49.0" prefWidth="171.0">
+               <children>
+                  <Text strokeType="OUTSIDE" strokeWidth="0.0" text="Staff ID" />
+                  <TextField fx:id="staffIdTextField" prefHeight="26.0" prefWidth="182.0" style="-fx-border-color: #2563Eb;" />
+               </children>
+            </VBox>
+         </children>
+      </AnchorPane>
+      <AnchorPane layoutX="198.0" layoutY="334.0" prefHeight="285.0" prefWidth="823.0">
+         <children>
+            <TableView fx:id="tableServiceUsage" layoutX="-95.0" onMouseClicked="#clickTableServiceUsage" prefHeight="209.0" prefWidth="873.0" style="-fx-border-color: #2563Eb;">
+               <columns>
+                  <TableColumn fx:id="columnServiceUsageId" prefWidth="126.66665649414062" text="Service Usage ID" />
+                  <TableColumn fx:id="columnServiceId" prefWidth="135.33331298828125" text="Service ID" />
+                  <TableColumn fx:id="columnCustomerId" prefWidth="160.66668701171875" text="Customer ID" />
+                  <TableColumn fx:id="columnStaffID" prefWidth="134.66668701171875" text="Staff ID" />
+                  <TableColumn fx:id="columnQuantity" prefWidth="167.33331298828125" text="Quantity" />
+                  <TableColumn fx:id="columnTotalAmount" prefWidth="167.33331298828125" text="Total Amount" />
+               </columns>
+            </TableView>
+         </children>
+      </AnchorPane>
+      <Text layoutX="251.0" layoutY="90.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Add New Service Usage">
+         <font>
+            <Font name="System Bold" size="14.0" />
+         </font>
+      </Text>
+   </children>
+</AnchorPane>

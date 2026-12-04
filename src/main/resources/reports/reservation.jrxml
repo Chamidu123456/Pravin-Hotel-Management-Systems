@@ -1,0 +1,119 @@
+<!-- Created with Jaspersoft Studio version 7.0.8.final using JasperReports Library version 7.0.8-6f896111  -->
+<jasperReport name="reservation" language="java" pageWidth="595" pageHeight="842" columnWidth="555" leftMargin="20" rightMargin="20" topMargin="20" bottomMargin="20" uuid="8047bdbb-e80e-4704-8474-7b8e59e9fb6e">
+	<property name="com.jaspersoft.studio.data.sql.tables" value=""/>
+	<property name="com.jaspersoft.studio.data.defaultdataadapter" value="MySql - HMS"/>
+	<query language="SQL"><![CDATA[SELECT * FROM reservation]]></query>
+	<field name="reservation_id" class="java.lang.String">
+		<property name="com.jaspersoft.studio.field.name" value="reservation_id"/>
+		<property name="com.jaspersoft.studio.field.label" value="reservation_id"/>
+		<property name="com.jaspersoft.studio.field.tree.path" value="reservation"/>
+	</field>
+	<field name="customer_id" class="java.lang.String">
+		<property name="com.jaspersoft.studio.field.name" value="customer_id"/>
+		<property name="com.jaspersoft.studio.field.label" value="customer_id"/>
+		<property name="com.jaspersoft.studio.field.tree.path" value="reservation"/>
+	</field>
+	<field name="room_id" class="java.lang.String">
+		<property name="com.jaspersoft.studio.field.name" value="room_id"/>
+		<property name="com.jaspersoft.studio.field.label" value="room_id"/>
+		<property name="com.jaspersoft.studio.field.tree.path" value="reservation"/>
+	</field>
+	<field name="id_type" class="java.lang.String">
+		<property name="com.jaspersoft.studio.field.name" value="id_type"/>
+		<property name="com.jaspersoft.studio.field.label" value="id_type"/>
+		<property name="com.jaspersoft.studio.field.tree.path" value="reservation"/>
+	</field>
+	<field name="email" class="java.lang.String">
+		<property name="com.jaspersoft.studio.field.name" value="email"/>
+		<property name="com.jaspersoft.studio.field.label" value="email"/>
+		<property name="com.jaspersoft.studio.field.tree.path" value="reservation"/>
+	</field>
+	<field name="reservation_date" class="java.sql.Date">
+		<property name="com.jaspersoft.studio.field.name" value="reservation_date"/>
+		<property name="com.jaspersoft.studio.field.label" value="reservation_date"/>
+		<property name="com.jaspersoft.studio.field.tree.path" value="reservation"/>
+	</field>
+	<field name="check_in_date" class="java.sql.Date">
+		<property name="com.jaspersoft.studio.field.name" value="check_in_date"/>
+		<property name="com.jaspersoft.studio.field.label" value="check_in_date"/>
+		<property name="com.jaspersoft.studio.field.tree.path" value="reservation"/>
+	</field>
+	<field name="check_out_date" class="java.sql.Date">
+		<property name="com.jaspersoft.studio.field.name" value="check_out_date"/>
+		<property name="com.jaspersoft.studio.field.label" value="check_out_date"/>
+		<property name="com.jaspersoft.studio.field.tree.path" value="reservation"/>
+	</field>
+	<background splitType="Stretch"/>
+	<title height="79" splitType="Stretch">
+		<element kind="staticText" uuid="b849a41a-e7ac-498e-b48b-f1d395ebf6af" x="110" y="30" width="374" height="30" forecolor="#164BF7" fontName="Algerian" fontSize="22.0" bold="true" hTextAlign="Center">
+			<text><![CDATA[Hotel MANAGEMENT SYSTEM]]></text>
+		</element>
+	</title>
+	<pageHeader height="37" splitType="Stretch">
+		<element kind="staticText" uuid="0db9f760-e07e-48af-8250-7791ea109d9c" x="220" y="2" width="160" height="30" fontSize="16.0" bold="true">
+			<text><![CDATA[Reservation Report]]></text>
+		</element>
+	</pageHeader>
+	<columnHeader height="61" splitType="Stretch">
+		<element kind="staticText" uuid="039b65c1-806d-494b-bb59-d0cab839dea7" x="0" y="10" width="80" height="24" bold="true">
+			<text><![CDATA[Reservation ID]]></text>
+		</element>
+		<element kind="staticText" uuid="11fa163b-3516-43c9-ad17-4cecfe83555d" x="90" y="10" width="60" height="24" bold="true">
+			<text><![CDATA[Customer ID]]></text>
+		</element>
+		<element kind="staticText" uuid="9c9e894b-510b-42d8-a382-4bafb8303160" x="160" y="10" width="60" height="24" bold="true">
+			<text><![CDATA[Room ID]]></text>
+		</element>
+		<element kind="staticText" uuid="8e22a6d5-6f6c-4da2-8bac-0c5fde6708b7" x="240" y="10" width="60" height="24" bold="true">
+			<text><![CDATA[ID Type]]></text>
+		</element>
+		<element kind="staticText" uuid="a9fa99a4-fce5-4711-93de-dc9305713f68" x="310" y="10" width="60" height="24" bold="true">
+			<text><![CDATA[Email]]></text>
+		</element>
+		<element kind="staticText" uuid="59cdafdd-4cbd-4a9f-8086-6229283aadff" x="380" y="10" width="60" height="30" bold="true">
+			<text><![CDATA[Reservation Date]]></text>
+		</element>
+		<element kind="staticText" uuid="eb6d7443-7016-48f3-a74e-d0fe04b4dd2b" x="450" y="10" width="50" height="30" bold="true">
+			<text><![CDATA[Check In Date]]></text>
+		</element>
+		<element kind="staticText" uuid="0c6cde09-89fd-4842-9527-cee073a91c1a" x="510" y="10" width="50" height="30" bold="true">
+			<text><![CDATA[Check Out Date]]></text>
+		</element>
+		<element kind="line" uuid="be779406-313e-43a5-979e-61a72c82250b" x="-10" y="50" width="579" height="1"/>
+	</columnHeader>
+	<detail>
+		<band height="58" splitType="Stretch">
+			<element kind="textField" uuid="87cb791d-c00f-4194-8398-88cd0b561608" x="0" y="10" width="64" height="30">
+				<expression><![CDATA[$F{reservation_id}]]></expression>
+			</element>
+			<element kind="textField" uuid="3dfdc0e4-8fff-4b41-9cb1-2345adffe649" x="90" y="10" width="60" height="30">
+				<expression><![CDATA[$F{customer_id}]]></expression>
+			</element>
+			<element kind="textField" uuid="989a2b26-1f41-44b4-83cf-2522e8b98a30" x="160" y="10" width="60" height="30">
+				<expression><![CDATA[$F{room_id}]]></expression>
+			</element>
+			<element kind="textField" uuid="f8d5b395-bf0e-45c2-934e-9afef5d2e19f" x="240" y="10" width="60" height="30">
+				<expression><![CDATA[$F{id_type}]]></expression>
+			</element>
+			<element kind="textField" uuid="a7976d13-bd2e-49b6-9aba-5adf6853ea22" x="310" y="10" width="60" height="30">
+				<expression><![CDATA[$F{email}]]></expression>
+			</element>
+			<element kind="textField" uuid="26085559-8aa4-41cc-831e-69322e6a780a" x="380" y="10" width="60" height="30">
+				<expression><![CDATA[$F{reservation_date}]]></expression>
+			</element>
+			<element kind="textField" uuid="b73cb656-aafb-40fa-b939-72fc272a885e" x="450" y="10" width="50" height="30">
+				<expression><![CDATA[$F{check_in_date}]]></expression>
+			</element>
+			<element kind="textField" uuid="135939d1-8a08-459c-b0e3-c0e6996845a4" x="510" y="10" width="50" height="30">
+				<expression><![CDATA[$F{check_out_date}]]></expression>
+			</element>
+		</band>
+	</detail>
+	<columnFooter height="45" splitType="Stretch"/>
+	<pageFooter height="54" splitType="Stretch">
+		<element kind="staticText" uuid="9da36525-ac33-4a12-b6bc-05d243126a7b" x="220" y="12" width="160" height="30" forecolor="#EB120E" fontSize="16.0" bold="true">
+			<text><![CDATA[Thank You!]]></text>
+		</element>
+	</pageFooter>
+	<summary height="42" splitType="Stretch"/>
+</jasperReport>

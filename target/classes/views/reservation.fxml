@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="578.0" prefWidth="1070.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="lk.ijse.hms77.controller.ReservationController">
+   <children>
+      <StackPane layoutX="-2.0" prefHeight="49.0" prefWidth="1072.0" style="-fx-background-color: #546E7A;">
+         <children>
+            <Text fill="#fbf5f5" strokeType="OUTSIDE" strokeWidth="0.0" text="Reservation Management">
+               <font>
+                  <Font name="Arial Bold" size="18.0" />
+               </font>
+            </Text>
+            <Button fx:id="mainMenuBtn" mnemonicParsing="false" onAction="#clickMainMenuBtn" prefHeight="30.0" prefWidth="100.0" style="-fx-background-color: #2c3e50; -fx-background-radius: 8px; -fx-cursor: hand;" text="Main Menu" textFill="WHITE" StackPane.alignment="CENTER_LEFT">
+        <font>
+      <Font name="System Bold" size="12.0" />
+   </font>
+   <StackPane.margin>
+      <Insets left="10.0" />
+   </StackPane.margin>
+</Button>
+         </children>
+      </StackPane>
+      <Text fill="#2f2e2e" layoutX="229.0" layoutY="78.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Add New Reservation">
+         <font>
+            <Font name="Arial Bold" size="14.0" />
+         </font>
+      </Text>
+      <AnchorPane layoutX="196.0" layoutY="98.0" prefHeight="244.0" prefWidth="615.0" style="-fx-background-color: dbeafe; -fx-background-radius: 15px;">
+         <children>
+            <VBox layoutX="33.0" layoutY="15.0" prefHeight="49.0" prefWidth="171.0">
+               <children>
+                  <Text strokeType="OUTSIDE" strokeWidth="0.0" text="Reservation  ID" />
+                  <TextField fx:id="reservationIdTextField" onKeyPressed="#pressSearchReservation" prefHeight="26.0" prefWidth="182.0" style="-fx-border-color: #2563Eb;" />
+               </children>
+            </VBox>
+            <VBox layoutX="216.0" layoutY="14.0" prefHeight="49.0" prefWidth="171.0">
+               <children>
+                  <Text strokeType="OUTSIDE" strokeWidth="0.0" text="Customer ID" />
+                  <TextField fx:id="customerIDTextField" prefHeight="26.0" prefWidth="182.0" style="-fx-border-color: #2563Eb;" />
+               </children>
+            </VBox>
+            <VBox layoutX="33.0" layoutY="74.0" prefHeight="49.0" prefWidth="171.0">
+               <children>
+                  <Text strokeType="OUTSIDE" strokeWidth="0.0" text="ID Type" />
+                  <TextField fx:id="IdTypeTextField" prefHeight="26.0" prefWidth="182.0" style="-fx-border-color: #2563Eb;" />
+               </children>
+            </VBox>
+            <VBox layoutX="216.0" layoutY="74.0" prefHeight="49.0" prefWidth="171.0">
+               <children>
+                  <Text strokeType="OUTSIDE" strokeWidth="0.0" text="Email" />
+                  <TextField fx:id="reservationEmailTextField" prefHeight="26.0" prefWidth="182.0" style="-fx-border-color: #2563Eb;" />
+               </children>
+            </VBox>
+            <HBox alignment="CENTER" layoutX="138.0" layoutY="187.0" prefHeight="36.0" prefWidth="355.0">
+               <children>
+                  <Button fx:id="reservationSaveBtn" mnemonicParsing="false" onAction="#clickSaveReservationBtn" prefHeight="36.0" prefWidth="68.0" style="-fx-background-color: #2563Eb; -fx-background-radius: 10px; -fx-cursor: hand;" text="Save" textFill="WHITE">
+                     <HBox.margin>
+                        <Insets bottom="2.0" left="2.0" right="2.0" top="2.0" />
+                     </HBox.margin>
+                  </Button>
+                  <Button fx:id="reservationUpdateBtn" mnemonicParsing="false" onAction="#clickUpdateReservationBtn" prefHeight="36.0" prefWidth="68.0" style="-fx-background-color: green; -fx-background-radius: 10px; -fx-cursor: hand;" text="Update" textFill="WHITE">
+                     <HBox.margin>
+                        <Insets bottom="2.0" left="2.0" right="2.0" top="2.0" />
+                     </HBox.margin>
+                  </Button>
+                  <Button fx:id="reservationDeleteBtn" mnemonicParsing="false" onAction="#clickDeleteReservationBtn" prefHeight="36.0" prefWidth="68.0" style="-fx-background-color: red; -fx-background-radius: 10px; -fx-cursor: hand;" text="Delete" textFill="WHITE">
+                     <HBox.margin>
+                        <Insets bottom="2.0" left="2.0" right="2.0" top="2.0" />
+                     </HBox.margin>
+                  </Button>
+                  <Button fx:id="reservationResetBtn" mnemonicParsing="false" onAction="#clickResetReservationBtn" prefHeight="36.0" prefWidth="68.0" style="-fx-background-color: yellow; -fx-background-radius: 10px; -fx-cursor: hand;" text="Reset" textFill="#ff7b00">
+                     <HBox.margin>
+                        <Insets bottom="2.0" left="2.0" right="2.0" top="2.0" />
+                     </HBox.margin>
+                  </Button>
+                  <Button fx:id="reservationPrintBtn" mnemonicParsing="false" onAction="#clickPrintReservationBtn" prefHeight="36.0" prefWidth="68.0" style="-fx-background-color: purple; -fx-background-radius: 10px; -fx-cursor: hand;" text="Print" textFill="WHITE">
+                     <HBox.margin>
+                        <Insets bottom="2.0" left="2.0" right="2.0" top="2.0" />
+                     </HBox.margin>
+                  </Button>
+               </children>
+            </HBox>
+            <VBox layoutX="398.0" layoutY="14.0" prefHeight="49.0" prefWidth="171.0">
+               <children>
+                  <Text strokeType="OUTSIDE" strokeWidth="0.0" text="Room ID" />
+                  <TextField fx:id="roomIdTextField" prefHeight="26.0" prefWidth="182.0" style="-fx-border-color: #2563Eb;" />
+               </children>
+            </VBox>
+            <VBox layoutX="398.0" layoutY="74.0" prefHeight="49.0" prefWidth="171.0">
+               <children>
+                  <Text strokeType="OUTSIDE" strokeWidth="0.0" text="Reservation Date" />
+                  <TextField fx:id="reservationDateTextField" prefHeight="26.0" prefWidth="182.0" promptText="yyyy-MM-dd" style="-fx-border-color: #2563Eb;" />
+               </children>
+            </VBox>
+            <VBox layoutX="33.0" layoutY="130.0" prefHeight="49.0" prefWidth="171.0">
+               <children>
+                  <Text strokeType="OUTSIDE" strokeWidth="0.0" text="Check In Date" />
+                  <TextField fx:id="reservationCheckInDateTextField" prefHeight="26.0" prefWidth="182.0" promptText="yyyy-MM-dd" style="-fx-border-color: #2563Eb;" />
+               </children>
+            </VBox>
+            <VBox layoutX="216.0" layoutY="130.0" prefHeight="49.0" prefWidth="171.0">
+               <children>
+                  <Text strokeType="OUTSIDE" strokeWidth="0.0" text="Check Out Date" />
+                  <TextField fx:id="reservationCheckOutDateTextField" prefHeight="26.0" prefWidth="182.0" promptText="yyyy-MM-dd" style="-fx-border-color: #2563Eb;" />
+               </children>
+            </VBox>
+         </children>
+      </AnchorPane>
+      <AnchorPane layoutX="182.0" layoutY="349.0" prefHeight="287.0" prefWidth="839.0">
+         <children>
+            <TableView fx:id="tableReservation" layoutX="-118.0" layoutY="14.0" onMouseClicked="#clickTableReservation" prefHeight="183.0" prefWidth="927.0" style="-fx-border-color: #2563Eb;">
+               <columns>
+                  <TableColumn fx:id="columnReservationId" prefWidth="92.00007629394531" text="Reservation ID" />
+                  <TableColumn fx:id="columnCustomerID" prefWidth="105.33331298828125" text="Customer ID" />
+                  <TableColumn fx:id="columnRoomId" prefWidth="95.33331298828125" text="Room ID" />
+                  <TableColumn fx:id="columnIdType" prefWidth="99.33334350585938" text="ID Type" />
+                  <TableColumn fx:id="columnEmail" prefWidth="170.00006103515625" text="Email" />
+                  <TableColumn fx:id="columnReservationDate" prefWidth="118.66668701171875" text="Reservation Date" />
+                  <TableColumn fx:id="columnCheckInDate" prefWidth="121.99993896484375" text="Check-in Date" />
+                  <TableColumn fx:id="columnCheckOutDate" prefWidth="123.3333740234375" text="Check-out Date" />
+               </columns>
+            </TableView>
+         </children>
+      </AnchorPane>
+   </children>
+</AnchorPane>

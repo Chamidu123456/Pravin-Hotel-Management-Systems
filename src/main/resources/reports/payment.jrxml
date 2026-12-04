@@ -1,0 +1,108 @@
+<!-- Created with Jaspersoft Studio version 7.0.8.final using JasperReports Library version 7.0.8-6f896111  -->
+<jasperReport name="payment" language="java" pageWidth="595" pageHeight="842" columnWidth="555" leftMargin="20" rightMargin="20" topMargin="20" bottomMargin="20" uuid="f0a7fa88-66fc-4849-b950-de61baf63923">
+	<property name="com.jaspersoft.studio.data.sql.tables" value=""/>
+	<property name="com.jaspersoft.studio.data.defaultdataadapter" value="MySql - HMS"/>
+	<query language="SQL"><![CDATA[SELECT * FROM payment]]></query>
+	<field name="payment_id" class="java.lang.String">
+		<property name="com.jaspersoft.studio.field.name" value="payment_id"/>
+		<property name="com.jaspersoft.studio.field.label" value="payment_id"/>
+		<property name="com.jaspersoft.studio.field.tree.path" value="payment"/>
+	</field>
+	<field name="reservation_id" class="java.lang.String">
+		<property name="com.jaspersoft.studio.field.name" value="reservation_id"/>
+		<property name="com.jaspersoft.studio.field.label" value="reservation_id"/>
+		<property name="com.jaspersoft.studio.field.tree.path" value="payment"/>
+	</field>
+	<field name="staff_id" class="java.lang.String">
+		<property name="com.jaspersoft.studio.field.name" value="staff_id"/>
+		<property name="com.jaspersoft.studio.field.label" value="staff_id"/>
+		<property name="com.jaspersoft.studio.field.tree.path" value="payment"/>
+	</field>
+	<field name="amount" class="java.math.BigDecimal">
+		<property name="com.jaspersoft.studio.field.name" value="amount"/>
+		<property name="com.jaspersoft.studio.field.label" value="amount"/>
+		<property name="com.jaspersoft.studio.field.tree.path" value="payment"/>
+	</field>
+	<field name="status" class="java.lang.String">
+		<property name="com.jaspersoft.studio.field.name" value="status"/>
+		<property name="com.jaspersoft.studio.field.label" value="status"/>
+		<property name="com.jaspersoft.studio.field.tree.path" value="payment"/>
+	</field>
+	<field name="method" class="java.lang.String">
+		<property name="com.jaspersoft.studio.field.name" value="method"/>
+		<property name="com.jaspersoft.studio.field.label" value="method"/>
+		<property name="com.jaspersoft.studio.field.tree.path" value="payment"/>
+	</field>
+	<field name="payment_date" class="java.sql.Date">
+		<property name="com.jaspersoft.studio.field.name" value="payment_date"/>
+		<property name="com.jaspersoft.studio.field.label" value="payment_date"/>
+		<property name="com.jaspersoft.studio.field.tree.path" value="payment"/>
+	</field>
+	<background splitType="Stretch"/>
+	<title height="79" splitType="Stretch">
+		<element kind="staticText" uuid="9ee63e1a-28d2-4795-be31-17d3c00777ee" x="110" y="30" width="374" height="30" forecolor="#164BF7" fontName="Algerian" fontSize="22.0" bold="true" hTextAlign="Center">
+			<text><![CDATA[Hotel MANAGEMENT SYSTEM]]></text>
+		</element>
+	</title>
+	<pageHeader height="37" splitType="Stretch">
+		<element kind="staticText" uuid="7e0e4f21-ef89-4d66-892b-066faf7686f2" x="220" y="2" width="160" height="30" fontSize="16.0" bold="true">
+			<text><![CDATA[Payment Report]]></text>
+		</element>
+	</pageHeader>
+	<columnHeader height="55" splitType="Stretch">
+		<element kind="staticText" uuid="86349c12-c945-48cd-89c7-4830cf450168" x="0" y="10" width="60" height="24" bold="true">
+			<text><![CDATA[Payment ID]]></text>
+		</element>
+		<element kind="staticText" uuid="96265a8a-dcb8-44a8-b3f4-3818f390314c" x="80" y="10" width="80" height="24" bold="true">
+			<text><![CDATA[Reservation ID]]></text>
+		</element>
+		<element kind="staticText" uuid="0c4acb79-04f6-42f7-a889-8002c0781fe7" x="180" y="10" width="50" height="24" bold="true">
+			<text><![CDATA[Staff ID]]></text>
+		</element>
+		<element kind="staticText" uuid="5a55fc80-6e02-42e1-88e2-0253f239fb24" x="250" y="10" width="60" height="24" bold="true">
+			<text><![CDATA[Amount]]></text>
+		</element>
+		<element kind="staticText" uuid="2a607c7c-f6dd-4c93-9c6b-9d8e2ad42cb3" x="330" y="10" width="60" height="24" bold="true">
+			<text><![CDATA[Status]]></text>
+		</element>
+		<element kind="staticText" uuid="9a60277c-7903-4149-adfc-27100b2ca3fd" x="410" y="10" width="60" height="20" bold="true">
+			<text><![CDATA[Method]]></text>
+		</element>
+		<element kind="staticText" uuid="6468493f-2ec0-470e-a31a-00a90e0426c6" x="490" y="10" width="70" height="24" bold="true">
+			<text><![CDATA[Payment Date]]></text>
+		</element>
+		<element kind="line" uuid="8e1ba485-d48f-4446-a8ab-237d246a94a4" x="-10" y="50" width="579" height="1"/>
+	</columnHeader>
+	<detail>
+		<band height="56" splitType="Stretch">
+			<element kind="textField" uuid="188bbc92-06d0-4104-a919-079692f274ce" x="0" y="10" width="60" height="30">
+				<expression><![CDATA[$F{payment_id}]]></expression>
+			</element>
+			<element kind="textField" uuid="ce118a1f-ccb5-4bf3-8318-c6f370b51004" x="80" y="10" width="60" height="30">
+				<expression><![CDATA[$F{reservation_id}]]></expression>
+			</element>
+			<element kind="textField" uuid="f9b3bfbd-2bd6-4447-88cc-cf7dd51cdcfe" x="180" y="10" width="60" height="30">
+				<expression><![CDATA[$F{staff_id}]]></expression>
+			</element>
+			<element kind="textField" uuid="65ba2b4d-fb49-4d25-a0dd-bfae674d25cb" x="250" y="10" width="60" height="30">
+				<expression><![CDATA[$F{amount}]]></expression>
+			</element>
+			<element kind="textField" uuid="dfa17471-6305-49ae-ad02-1180f0ffb21b" x="330" y="10" width="60" height="30">
+				<expression><![CDATA[$F{status}]]></expression>
+			</element>
+			<element kind="textField" uuid="7a409847-c371-419f-91e3-c16830a036e6" x="410" y="10" width="60" height="30">
+				<expression><![CDATA[$F{method}]]></expression>
+			</element>
+			<element kind="textField" uuid="dd0831dc-d487-4a89-b5d4-0770a2b84916" x="490" y="10" width="60" height="30">
+				<expression><![CDATA[$F{payment_date}]]></expression>
+			</element>
+		</band>
+	</detail>
+	<columnFooter height="45" splitType="Stretch"/>
+	<pageFooter height="54" splitType="Stretch">
+		<element kind="staticText" uuid="1e4e27b1-0e42-4971-bc39-ab3f4766eacc" x="230" y="10" width="110" height="30" forecolor="#F2211D" fontSize="16.0" bold="true">
+			<text><![CDATA[Thank You!]]></text>
+		</element>
+	</pageFooter>
+	<summary height="42" splitType="Stretch"/>
+</jasperReport>

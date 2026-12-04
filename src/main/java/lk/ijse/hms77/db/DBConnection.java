@@ -5,7 +5,7 @@ import java.sql.DriverManager;
 import java.sql.SQLException;
 
 public class DBConnection {
-    final String DB_URL = "jdbc:mysql://localhost:3306/pos";
+    final String DB_URL = "jdbc:mysql://localhost:3306/hms";
     final String DB_USERNAME = "root";
     final String DB_PASSWORD = "ijse";
     

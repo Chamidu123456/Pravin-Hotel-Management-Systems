@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="578.0" prefWidth="999.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="lk.ijse.hms77.controller.InvoiceController">
+   <children>
+      <StackPane prefHeight="47.0" prefWidth="1000.0" style="-fx-background-color: #546E7A;">
+         <children>
+            <Text fill="#fbf5f5" strokeType="OUTSIDE" strokeWidth="0.0" text="Invoice Management">
+               <font>
+                  <Font name="Arial Bold" size="18.0" />
+               </font>
+            </Text>
+             <Button fx:id="mainMenuBtn" mnemonicParsing="false" onAction="#clickMainMenuBtn" prefHeight="30.0" prefWidth="100.0" style="-fx-background-color: #2c3e50; -fx-background-radius: 8px; -fx-cursor: hand;" text="Main Menu" textFill="WHITE" StackPane.alignment="CENTER_LEFT">
+               <font>
+                  <Font name="System Bold" size="12.0" />
+               </font>
+               <StackPane.margin>
+                  <Insets left="10.0" />
+               </StackPane.margin>
+            </Button>
+         </children>
+      </StackPane>
+      <Text layoutX="237.0" layoutY="78.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Add New Invoice">
+         <font>
+            <Font name="System Bold" size="12.0" />
+         </font>
+      </Text>
+      <AnchorPane layoutX="204.0" layoutY="87.0" prefHeight="213.0" prefWidth="616.0" style="-fx-background-color: dbeafe; -fx-background-radius: 15px;">
+         <children>
+            <VBox layoutX="33.0" layoutY="15.0" prefHeight="49.0" prefWidth="171.0">
+               <children>
+                  <Text strokeType="OUTSIDE" strokeWidth="0.0" text="Invoice ID" />
+                  <TextField fx:id="invoiceIdTextField" onKeyPressed="#pressSearchInvoice" prefHeight="26.0" prefWidth="182.0" style="-fx-border-color: #2563Eb;" />
+               </children>
+            </VBox>
+            <VBox layoutX="216.0" layoutY="14.0" prefHeight="49.0" prefWidth="171.0">
+               <children>
+                  <Text strokeType="OUTSIDE" strokeWidth="0.0" text="Payment ID" />
+                  <TextField fx:id="paymentIdTextField" prefHeight="26.0" prefWidth="182.0" style="-fx-border-color: #2563Eb;" />
+               </children>
+            </VBox>
+            <VBox layoutX="33.0" layoutY="74.0" prefHeight="49.0" prefWidth="171.0">
+               <children>
+                  <Text strokeType="OUTSIDE" strokeWidth="0.0" text="Total Amount" />
+                  <TextField fx:id="totalAmountTextField" prefHeight="26.0" prefWidth="182.0" style="-fx-border-color: #2563Eb;" />
+               </children>
+            </VBox>
+            <VBox layoutX="216.0" layoutY="74.0" prefHeight="49.0" prefWidth="171.0">
+               <children>
+                  <Text strokeType="OUTSIDE" strokeWidth="0.0" text="Tax" />
+                  <TextField fx:id="taxTextField" prefHeight="26.0" prefWidth="182.0" style="-fx-border-color: #2563Eb;" />
+               </children>
+            </VBox>
+            <HBox alignment="CENTER" layoutX="130.0" layoutY="139.0" prefHeight="36.0" prefWidth="355.0">
+               <children>
+                  <Button fx:id="invoiceSaveBtn" mnemonicParsing="false" onAction="#clickSaveInvoiceBtn" prefHeight="36.0" prefWidth="68.0" style="-fx-background-color: #2563eb; -fx-background-radius: 10px; -fx-cursor: hand;" text="Save" textFill="WHITE">
+                     <HBox.margin>
+                        <Insets bottom="2.0" left="2.0" right="2.0" top="2.0" />
+                     </HBox.margin>
+                  </Button>
+                  <Button fx:id="invoiceUpdateBtn" mnemonicParsing="false" onAction="#clickUpdateInvoiceBtn" prefHeight="36.0" prefWidth="68.0" style="-fx-background-color: green; -fx-background-radius: 10px; -fx-cursor: hand;" text="Update" textFill="WHITE">
+                     <HBox.margin>
+                        <Insets bottom="2.0" left="2.0" right="2.0" top="2.0" />
+                     </HBox.margin>
+                  </Button>
+                  <Button fx:id="invoiceDeleteBtn" mnemonicParsing="false" onAction="#clickDeleteInvoiceBtn" prefHeight="36.0" prefWidth="68.0" style="-fx-background-color: red; -fx-background-radius: 10px; -fx-cursor: hand;" text="Delete" textFill="WHITE">
+                     <HBox.margin>
+                        <Insets bottom="2.0" left="2.0" right="2.0" top="2.0" />
+                     </HBox.margin>
+                  </Button>
+                  <Button fx:id="invoiceResetBtn" mnemonicParsing="false" onAction="#clickResetInvoiceBtn" prefHeight="36.0" prefWidth="68.0" style="-fx-background-color: yellow; -fx-background-radius: 10px; -fx-cursor: hand;" text="Reset" textFill="#ff7b00">
+                     <HBox.margin>
+                        <Insets bottom="2.0" left="2.0" right="2.0" top="2.0" />
+                     </HBox.margin>
+                  </Button>
+                  <Button fx:id="invoicePrintBtn" mnemonicParsing="false" onAction="#clickPrintInvoiceBtn" prefHeight="36.0" prefWidth="68.0" style="-fx-background-color: purple; -fx-background-radius: 10px; -fx-cursor: hand;" text="Print" textFill="WHITE">
+                     <HBox.margin>
+                        <Insets bottom="2.0" left="2.0" right="2.0" top="2.0" />
+                     </HBox.margin>
+                  </Button>
+               </children>
+            </HBox>
+            <VBox layoutX="398.0" layoutY="14.0" prefHeight="49.0" prefWidth="171.0">
+               <children>
+                  <Text strokeType="OUTSIDE" strokeWidth="0.0" text="Status" />
+                  <TextField fx:id="statusTextField" prefHeight="26.0" prefWidth="182.0" style="-fx-border-color: #2563Eb;" />
+               </children>
+            </VBox>
+            <VBox layoutX="398.0" layoutY="74.0" prefHeight="49.0" prefWidth="171.0">
+               <children>
+                  <Text strokeType="OUTSIDE" strokeWidth="0.0" text="Invoice Date" />
+                  <TextField fx:id="invoiceDateTextField" prefHeight="26.0" prefWidth="182.0" promptText="yyyy-MM-dd" style="-fx-border-color: #2563Eb;" />
+               </children>
+            </VBox>
+         </children>
+      </AnchorPane>
+      <TableView fx:id="tableInvoice" layoutX="112.0" layoutY="334.0" onMouseClicked="#clickTableInvoice" prefHeight="206.0" prefWidth="776.0" style="-fx-border-color: #2563Eb;">
+         <columns>
+            <TableColumn fx:id="columnInvoiceId" prefWidth="123.33331298828125" text="Invoice ID" />
+            <TableColumn fx:id="columnPaymentId" prefWidth="117.99996948242188" text="Payment ID" />
+            <TableColumn fx:id="columnStatus" prefWidth="139.33331298828125" text="Status" />
+            <TableColumn fx:id="columnTotalAmount" prefWidth="133.33331298828125" text="Total Amount" />
+            <TableColumn fx:id="columnTax" prefWidth="125.333251953125" text="Tax" />
+            <TableColumn fx:id="columnInvoiceDate" prefWidth="141.3333740234375" text="Invoice Date" />
+         </columns>
+      </TableView>
+   </children>
+</AnchorPane>

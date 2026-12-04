@@ -1,0 +1,97 @@
+<!-- Created with Jaspersoft Studio version 7.0.8.final using JasperReports Library version 7.0.8-6f896111  -->
+<jasperReport name="invoices" language="java" pageWidth="595" pageHeight="842" columnWidth="555" leftMargin="20" rightMargin="20" topMargin="20" bottomMargin="20" uuid="c4da687b-b449-435e-a1a0-d4352b7865c7">
+	<property name="com.jaspersoft.studio.data.sql.tables" value=""/>
+	<property name="com.jaspersoft.studio.data.defaultdataadapter" value="MySql - HMS"/>
+	<query language="SQL"><![CDATA[SELECT * FROM invoices]]></query>
+	<field name="invoice_id" class="java.lang.String">
+		<property name="com.jaspersoft.studio.field.name" value="invoice_id"/>
+		<property name="com.jaspersoft.studio.field.label" value="invoice_id"/>
+		<property name="com.jaspersoft.studio.field.tree.path" value="invoices"/>
+	</field>
+	<field name="payment_id" class="java.lang.String">
+		<property name="com.jaspersoft.studio.field.name" value="payment_id"/>
+		<property name="com.jaspersoft.studio.field.label" value="payment_id"/>
+		<property name="com.jaspersoft.studio.field.tree.path" value="invoices"/>
+	</field>
+	<field name="status" class="java.lang.String">
+		<property name="com.jaspersoft.studio.field.name" value="status"/>
+		<property name="com.jaspersoft.studio.field.label" value="status"/>
+		<property name="com.jaspersoft.studio.field.tree.path" value="invoices"/>
+	</field>
+	<field name="total_amount" class="java.math.BigDecimal">
+		<property name="com.jaspersoft.studio.field.name" value="total_amount"/>
+		<property name="com.jaspersoft.studio.field.label" value="total_amount"/>
+		<property name="com.jaspersoft.studio.field.tree.path" value="invoices"/>
+	</field>
+	<field name="tax" class="java.math.BigDecimal">
+		<property name="com.jaspersoft.studio.field.name" value="tax"/>
+		<property name="com.jaspersoft.studio.field.label" value="tax"/>
+		<property name="com.jaspersoft.studio.field.tree.path" value="invoices"/>
+	</field>
+	<field name="invoice_date" class="java.sql.Date">
+		<property name="com.jaspersoft.studio.field.name" value="invoice_date"/>
+		<property name="com.jaspersoft.studio.field.label" value="invoice_date"/>
+		<property name="com.jaspersoft.studio.field.tree.path" value="invoices"/>
+	</field>
+	<background splitType="Stretch"/>
+	<title height="79" splitType="Stretch">
+		<element kind="staticText" uuid="c4fb257e-0131-431c-8aed-5b43b34a2f38" x="110" y="30" width="374" height="30" forecolor="#164BF7" fontName="Algerian" fontSize="22.0" bold="true" hTextAlign="Center">
+			<text><![CDATA[Hotel MANAGEMENT SYSTEM]]></text>
+		</element>
+	</title>
+	<pageHeader height="37" splitType="Stretch">
+		<element kind="staticText" uuid="d18aaa66-247b-4e18-9ab8-99801ee8700a" x="240" y="2" width="140" height="30" fontSize="16.0" bold="true">
+			<text><![CDATA[Invoice Report]]></text>
+		</element>
+	</pageHeader>
+	<columnHeader height="61" splitType="Stretch">
+		<element kind="staticText" uuid="d51cc169-5386-44db-aebc-7f6f151610e0" x="0" y="10" width="50" height="24" bold="true">
+			<text><![CDATA[Invoice ID]]></text>
+		</element>
+		<element kind="staticText" uuid="0204319c-59d4-4614-8d21-bea9e489fb50" x="80" y="10" width="70" height="24" bold="true">
+			<text><![CDATA[Payment ID]]></text>
+		</element>
+		<element kind="staticText" uuid="0793d045-d8b4-4bb8-adcd-11370e49c7c0" x="180" y="10" width="70" height="24" bold="true">
+			<text><![CDATA[Status]]></text>
+		</element>
+		<element kind="staticText" uuid="2a863679-7eda-4669-86a0-6d249bdfd9bf" x="280" y="10" width="70" height="24" bold="true">
+			<text><![CDATA[Total Amount]]></text>
+		</element>
+		<element kind="staticText" uuid="353a9742-f331-435b-80a1-489b9f6b0862" x="380" y="10" width="70" height="24" bold="true">
+			<text><![CDATA[Tax]]></text>
+		</element>
+		<element kind="staticText" uuid="b9cf4165-7c15-4b13-8678-bb14e12c19a2" x="480" y="10" width="70" height="24" bold="true">
+			<text><![CDATA[Invoice Date]]></text>
+		</element>
+		<element kind="line" uuid="0ca67c2c-c450-4ae8-b44f-fbfb93302b0e" x="-10" y="47" width="569" height="1"/>
+	</columnHeader>
+	<detail>
+		<band height="55" splitType="Stretch">
+			<element kind="textField" uuid="d437020a-0c27-4c73-9d31-97036798ffaa" x="0" y="10" width="60" height="30">
+				<expression><![CDATA[$F{invoice_id}]]></expression>
+			</element>
+			<element kind="textField" uuid="f5f3fc96-78d5-4f97-82a0-d6e03bf6f5b4" x="80" y="10" width="60" height="30">
+				<expression><![CDATA[$F{payment_id}]]></expression>
+			</element>
+			<element kind="textField" uuid="3094995c-5bcb-4aa7-906e-399eb2434686" x="180" y="10" width="60" height="30">
+				<expression><![CDATA[$F{status}]]></expression>
+			</element>
+			<element kind="textField" uuid="5547c3e1-7cf6-4d2d-ab6e-d231c0465d1b" x="280" y="10" width="60" height="30">
+				<expression><![CDATA[$F{total_amount}]]></expression>
+			</element>
+			<element kind="textField" uuid="c8520d10-c7e1-4fac-806e-9c6fc9d27c72" x="380" y="10" width="60" height="30">
+				<expression><![CDATA[$F{tax}]]></expression>
+			</element>
+			<element kind="textField" uuid="f9049e75-2ddc-4d93-8bfb-f92acc4bdd73" x="480" y="10" width="60" height="30">
+				<expression><![CDATA[$F{invoice_date}]]></expression>
+			</element>
+		</band>
+	</detail>
+	<columnFooter height="45" splitType="Stretch"/>
+	<pageFooter height="54" splitType="Stretch">
+		<element kind="staticText" uuid="84f43611-b4d0-44b8-8f97-505b1c0b566c" x="250" y="12" width="110" height="30" forecolor="#F0312E" fontSize="16.0" bold="true">
+			<text><![CDATA[Thank You!]]></text>
+		</element>
+	</pageFooter>
+	<summary height="42" splitType="Stretch"/>
+</jasperReport>

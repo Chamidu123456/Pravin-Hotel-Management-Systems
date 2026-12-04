@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="580.0" prefWidth="1000.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="lk.ijse.hms77.controller.RoomController">
+   <children>
+      <StackPane prefHeight="47.0" prefWidth="1000.0" style="-fx-background-color: #546E7A;">
+         <children>
+            <Text fill="#fbf5f5" strokeType="OUTSIDE" strokeWidth="0.0" text="Room Management">
+               <font>
+                  <Font name="Arial Bold" size="18.0" />
+               </font>
+            </Text>
+            <Button fx:id="mainMenuBtn" mnemonicParsing="false" onAction="#clickMainMenuBtn" prefHeight="30.0" prefWidth="100.0" style="-fx-background-color: #2c3e50; -fx-background-radius: 8px; -fx-cursor: hand;" text="Main Menu" textFill="WHITE" StackPane.alignment="CENTER_LEFT">
+               <font>
+                  <Font name="System Bold" size="12.0" />
+               </font>
+               <StackPane.margin>
+                  <Insets left="10.0" />
+               </StackPane.margin>
+            </Button>
+         </children>
+      </StackPane>
+      <Text layoutX="227.0" layoutY="68.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Add New Rooms">
+         <font>
+            <Font name="System Bold" size="12.0" />
+         </font>
+      </Text>
+      <AnchorPane layoutX="194.0" layoutY="77.0" prefHeight="262.0" prefWidth="613.0" style="-fx-background-color: dbeafe; -fx-background-radius: 15px;">
+         <children>
+            <VBox layoutX="33.0" layoutY="15.0" prefHeight="49.0" prefWidth="171.0">
+               <children>
+                  <Text strokeType="OUTSIDE" strokeWidth="0.0" text="Room ID" />
+                  <TextField fx:id="roomIdTextField" onKeyPressed="#pressSearchRoom" prefHeight="26.0" prefWidth="182.0" style="-fx-border-color: #2563Eb;" />
+               </children>
+            </VBox>
+            <VBox layoutX="216.0" layoutY="14.0" prefHeight="49.0" prefWidth="171.0">
+               <children>
+                  <Text strokeType="OUTSIDE" strokeWidth="0.0" text="Room Number" />
+                  <TextField fx:id="roomNumberTextField" prefHeight="26.0" prefWidth="182.0" style="-fx-border-color: #2563Eb;" />
+               </children>
+            </VBox>
+            <VBox layoutX="33.0" layoutY="74.0" prefHeight="49.0" prefWidth="171.0">
+               <children>
+                  <Text strokeType="OUTSIDE" strokeWidth="0.0" text="Room Price" />
+                  <TextField fx:id="roomPriceTextField" prefHeight="26.0" prefWidth="182.0" style="-fx-border-color: #2563Eb;" />
+               </children>
+            </VBox>
+            <VBox layoutX="216.0" layoutY="74.0" prefHeight="49.0" prefWidth="171.0">
+               <children>
+                  <Text strokeType="OUTSIDE" strokeWidth="0.0" text="Room Status" />
+                  <TextField fx:id="roomStatusTextField" prefHeight="26.0" prefWidth="182.0" style="-fx-border-color: #2563Eb;" />
+               </children>
+            </VBox>
+            <VBox layoutX="119.0" layoutY="131.0" prefHeight="82.0" prefWidth="355.0">
+               <children>
+                  <Text strokeType="OUTSIDE" strokeWidth="0.0" text="Room Description" />
+                  <TextArea fx:id="roomDescriptionTextField" prefHeight="200.0" prefWidth="200.0" style="-fx-border-color: #2563Eb;" />
+               </children>
+            </VBox>
+            <HBox alignment="CENTER" layoutX="120.0" layoutY="220.0" prefHeight="36.0" prefWidth="355.0">
+               <children>
+                  <Button fx:id="roomSaveBtn" mnemonicParsing="false" onAction="#clickSaveRoomBtn" prefHeight="36.0" prefWidth="68.0" style="-fx-background-color: #2563eb; -fx-background-radius: 10px; -fx-cursor: hand;" text="Save" textFill="WHITE">
+                     <HBox.margin>
+                        <Insets bottom="2.0" left="2.0" right="2.0" top="2.0" />
+                     </HBox.margin>
+                  </Button>
+                  <Button fx:id="roomUpdateBtn" mnemonicParsing="false" onAction="#clickUpdateRoomBtn" prefHeight="36.0" prefWidth="68.0" style="-fx-background-color: green; -fx-background-radius: 10px; -fx-cursor: hand;" text="Update" textFill="WHITE">
+                     <HBox.margin>
+                        <Insets bottom="2.0" left="2.0" right="2.0" top="2.0" />
+                     </HBox.margin>
+                  </Button>
+                  <Button fx:id="roomDeleteBtn" mnemonicParsing="false" onAction="#clickDeleteRoomBtn" prefHeight="36.0" prefWidth="68.0" style="-fx-background-color: red; -fx-background-radius: 10px; -fx-cursor: hand;" text="Delete" textFill="WHITE">
+                     <HBox.margin>
+                        <Insets bottom="2.0" left="2.0" right="2.0" top="2.0" />
+                     </HBox.margin>
+                  </Button>
+                  <Button fx:id="roomResetBtn" mnemonicParsing="false" onAction="#clickResetRoomBtn" prefHeight="36.0" prefWidth="68.0" style="-fx-background-color: yellow; -fx-background-radius: 10px; -fx-cursor: hand;" text="Reset" textFill="#ff7b00">
+                     <HBox.margin>
+                        <Insets bottom="2.0" left="2.0" right="2.0" top="2.0" />
+                     </HBox.margin>
+                  </Button>
+                  <Button fx:id="roomPrintBtn" mnemonicParsing="false" onAction="#clickPrintRoomBtn" prefHeight="36.0" prefWidth="68.0" style="-fx-background-color: purple; -fx-background-radius: 10px; -fx-cursor: hand;" text="Print" textFill="WHITE">
+                     <HBox.margin>
+                        <Insets bottom="2.0" left="2.0" right="2.0" top="2.0" />
+                     </HBox.margin>
+                  </Button>
+               </children>
+            </HBox>
+            <VBox layoutX="398.0" layoutY="14.0" prefHeight="49.0" prefWidth="171.0">
+               <children>
+                  <Text strokeType="OUTSIDE" strokeWidth="0.0" text="Room Type" />
+                  <TextField fx:id="roomTypeTextField" prefHeight="26.0" prefWidth="182.0" style="-fx-border-color: #2563Eb;" />
+               </children>
+            </VBox>
+         </children>
+      </AnchorPane>
+      <TableView fx:id="tableRoom" layoutX="112.0" layoutY="360.0" prefHeight="206.0" prefWidth="776.0" style="-fx-border-color: #2563Eb;">
+         <columns>
+            <TableColumn fx:id="columnId" prefWidth="84.0" text="ID" />
+            <TableColumn fx:id="columnNumber" prefWidth="129.99996948242188" text="Number" />
+            <TableColumn fx:id="columnType" prefWidth="140.0" text="Type" />
+            <TableColumn fx:id="columnPrice" prefWidth="110.0" text="Price" />
+            <TableColumn fx:id="columnStatus" prefWidth="113.33331298828125" text="Status" />
+            <TableColumn fx:id="columnDescription" prefWidth="200.66668701171875" text="Description" />
+         </columns>
+      </TableView>
+   </children>
+</AnchorPane>

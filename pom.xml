@@ -7,8 +7,8 @@
     <packaging>jar</packaging>
     <properties>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
-        <maven.compiler.release>26</maven.compiler.release>
-        <exec.mainClass>lk.ijse.hms77.Hms77</exec.mainClass>
+        <maven.compiler.release>24</maven.compiler.release>
+        <exec.mainClass>lk.ijse.hms77.AppInitializer</exec.mainClass>
     </properties>
     <dependencies>
         <dependency>
@@ -67,7 +67,6 @@
             <groupId>net.sf.jasperreports</groupId>
             <artifactId>jasperreports-functions</artifactId>
             <version>7.0.3</version>
-        </dependency>            
+        </dependency> 
     </dependencies>
-    <name>hms77mvn</name>
 </project>

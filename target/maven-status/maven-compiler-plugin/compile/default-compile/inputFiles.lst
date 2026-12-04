@@ -1,7 +1,10 @@
+C:\Users\MI COMPUTERS\Documents\java oop\hms77\src\main\java\lk\ijse\hms77\AppInitializer.java
 C:\Users\MI COMPUTERS\Documents\java oop\hms77\src\main\java\lk\ijse\hms77\controller\AdminController.java
 C:\Users\MI COMPUTERS\Documents\java oop\hms77\src\main\java\lk\ijse\hms77\controller\CustomerController.java
+C:\Users\MI COMPUTERS\Documents\java oop\hms77\src\main\java\lk\ijse\hms77\controller\HomeController.java
 C:\Users\MI COMPUTERS\Documents\java oop\hms77\src\main\java\lk\ijse\hms77\controller\InventoryController.java
 C:\Users\MI COMPUTERS\Documents\java oop\hms77\src\main\java\lk\ijse\hms77\controller\InvoiceController.java
+C:\Users\MI COMPUTERS\Documents\java oop\hms77\src\main\java\lk\ijse\hms77\controller\LoginController.java
 C:\Users\MI COMPUTERS\Documents\java oop\hms77\src\main\java\lk\ijse\hms77\controller\ManagerController.java
 C:\Users\MI COMPUTERS\Documents\java oop\hms77\src\main\java\lk\ijse\hms77\controller\PaymentController.java
 C:\Users\MI COMPUTERS\Documents\java oop\hms77\src\main\java\lk\ijse\hms77\controller\ReservationController.java
@@ -14,7 +17,7 @@ C:\Users\MI COMPUTERS\Documents\java oop\hms77\src\main\java\lk\ijse\hms77\Hms77
 C:\Users\MI COMPUTERS\Documents\java oop\hms77\src\main\java\lk\ijse\hms77\model\Admin.java
 C:\Users\MI COMPUTERS\Documents\java oop\hms77\src\main\java\lk\ijse\hms77\model\Customer.java
 C:\Users\MI COMPUTERS\Documents\java oop\hms77\src\main\java\lk\ijse\hms77\model\Inventory.java
-C:\Users\MI COMPUTERS\Documents\java oop\hms77\src\main\java\lk\ijse\hms77\model\Invoice.java
+C:\Users\MI COMPUTERS\Documents\java oop\hms77\src\main\java\lk\ijse\hms77\model\Invoices.java
 C:\Users\MI COMPUTERS\Documents\java oop\hms77\src\main\java\lk\ijse\hms77\model\Manager.java
 C:\Users\MI COMPUTERS\Documents\java oop\hms77\src\main\java\lk\ijse\hms77\model\Payment.java
 C:\Users\MI COMPUTERS\Documents\java oop\hms77\src\main\java\lk\ijse\hms77\model\Reservation.java

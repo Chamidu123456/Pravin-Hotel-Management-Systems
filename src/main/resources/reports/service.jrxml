@@ -1,0 +1,86 @@
+<!-- Created with Jaspersoft Studio version 7.0.8.final using JasperReports Library version 7.0.8-6f896111  -->
+<jasperReport name="service" language="java" pageWidth="595" pageHeight="842" columnWidth="555" leftMargin="20" rightMargin="20" topMargin="20" bottomMargin="20" uuid="fdcddc5c-784c-4db3-8d0f-26338ce266e7">
+	<property name="com.jaspersoft.studio.data.sql.tables" value=""/>
+	<property name="com.jaspersoft.studio.data.defaultdataadapter" value="MySql - HMS"/>
+	<query language="SQL"><![CDATA[SELECT * FROM service]]></query>
+	<field name="service_id" class="java.lang.String">
+		<property name="com.jaspersoft.studio.field.name" value="service_id"/>
+		<property name="com.jaspersoft.studio.field.label" value="service_id"/>
+		<property name="com.jaspersoft.studio.field.tree.path" value="service"/>
+	</field>
+	<field name="name" class="java.lang.String">
+		<property name="com.jaspersoft.studio.field.name" value="name"/>
+		<property name="com.jaspersoft.studio.field.label" value="name"/>
+		<property name="com.jaspersoft.studio.field.tree.path" value="service"/>
+	</field>
+	<field name="type" class="java.lang.String">
+		<property name="com.jaspersoft.studio.field.name" value="type"/>
+		<property name="com.jaspersoft.studio.field.label" value="type"/>
+		<property name="com.jaspersoft.studio.field.tree.path" value="service"/>
+	</field>
+	<field name="price" class="java.math.BigDecimal">
+		<property name="com.jaspersoft.studio.field.name" value="price"/>
+		<property name="com.jaspersoft.studio.field.label" value="price"/>
+		<property name="com.jaspersoft.studio.field.tree.path" value="service"/>
+	</field>
+	<field name="description" class="java.lang.String">
+		<property name="com.jaspersoft.studio.field.name" value="description"/>
+		<property name="com.jaspersoft.studio.field.label" value="description"/>
+		<property name="com.jaspersoft.studio.field.tree.path" value="service"/>
+	</field>
+	<background splitType="Stretch"/>
+	<title height="79" splitType="Stretch">
+		<element kind="staticText" uuid="e0d9c379-4e9b-4376-a3ac-dbd98667db5f" x="110" y="30" width="374" height="30" forecolor="#164BF7" fontName="Algerian" fontSize="22.0" bold="true" hTextAlign="Center">
+			<text><![CDATA[Hotel MANAGEMENT SYSTEM]]></text>
+		</element>
+	</title>
+	<pageHeader height="37" splitType="Stretch">
+		<element kind="staticText" uuid="0aa0d318-86ae-419f-befe-c55b3e08983b" x="220" y="2" width="140" height="30" fontSize="16.0" bold="true" hTextAlign="Center">
+			<text><![CDATA[Service Report]]></text>
+		</element>
+	</pageHeader>
+	<columnHeader height="56" splitType="Stretch">
+		<element kind="staticText" uuid="b403710d-d1a5-4767-9157-c28af6618f4a" x="20" y="10" width="60" height="24" bold="true" hTextAlign="Center">
+			<text><![CDATA[ID]]></text>
+		</element>
+		<element kind="staticText" uuid="63e43169-f89b-42c4-8099-5bd15902cf68" x="120" y="10" width="60" height="24" bold="true" hTextAlign="Center">
+			<text><![CDATA[Name]]></text>
+		</element>
+		<element kind="staticText" uuid="969c6d57-986c-4d21-bbd3-946ff23d6764" x="200" y="10" width="70" height="24" bold="true" hTextAlign="Center">
+			<text><![CDATA[Type]]></text>
+		</element>
+		<element kind="staticText" uuid="955e13f7-ffa6-4723-8ab3-636b9c2deb4b" x="320" y="10" width="60" height="24" bold="true" hTextAlign="Center">
+			<text><![CDATA[Price]]></text>
+		</element>
+		<element kind="staticText" uuid="ae122d8e-00bc-4981-9f5c-e4ebe3577a9f" x="420" y="10" width="60" height="24" bold="true" hTextAlign="Center">
+			<text><![CDATA[Description]]></text>
+		</element>
+		<element kind="line" uuid="8264b38b-8d75-4f22-a559-e769d71b6383" x="0" y="47" width="529" height="1"/>
+	</columnHeader>
+	<detail>
+		<band height="56" splitType="Stretch">
+			<element kind="textField" uuid="01a86b21-26a4-4aea-9c91-e4ade9f63ebe" x="20" y="10" width="60" height="30" hTextAlign="Center">
+				<expression><![CDATA[$F{service_id}]]></expression>
+			</element>
+			<element kind="textField" uuid="998893f7-99fd-44fe-a530-1e19a0983315" x="120" y="10" width="60" height="30" hTextAlign="Center">
+				<expression><![CDATA[$F{name}]]></expression>
+			</element>
+			<element kind="textField" uuid="4adbaea4-7770-4e25-a775-985d8139c5f2" x="200" y="10" width="80" height="30" hTextAlign="Center">
+				<expression><![CDATA[$F{type}]]></expression>
+			</element>
+			<element kind="textField" uuid="3fedb671-fd59-4f33-92ae-2985da3518ca" x="320" y="10" width="60" height="30" hTextAlign="Center">
+				<expression><![CDATA[$F{price}]]></expression>
+			</element>
+			<element kind="textField" uuid="75705a1b-4167-4959-871f-8419f3be34be" x="420" y="10" width="60" height="30" hTextAlign="Center">
+				<expression><![CDATA[$F{description}]]></expression>
+			</element>
+		</band>
+	</detail>
+	<columnFooter height="45" splitType="Stretch"/>
+	<pageFooter height="54" splitType="Stretch">
+		<element kind="staticText" uuid="706d048b-8c8d-4ee2-825d-41e18b69dfa9" x="220" y="12" width="140" height="30" forecolor="#EB1B17" fontSize="16.0" bold="true" hTextAlign="Center">
+			<text><![CDATA[Thank You!]]></text>
+		</element>
+	</pageFooter>
+	<summary height="42" splitType="Stretch"/>
+</jasperReport>

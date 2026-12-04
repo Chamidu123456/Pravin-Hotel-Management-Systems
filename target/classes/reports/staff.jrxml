@@ -1,0 +1,97 @@
+<!-- Created with Jaspersoft Studio version 7.0.8.final using JasperReports Library version 7.0.8-6f896111  -->
+<jasperReport name="staff" language="java" pageWidth="595" pageHeight="842" columnWidth="555" leftMargin="20" rightMargin="20" topMargin="20" bottomMargin="20" uuid="01ffdb8d-20da-4a60-80b6-806559b37fb9">
+	<property name="com.jaspersoft.studio.data.sql.tables" value=""/>
+	<property name="com.jaspersoft.studio.data.defaultdataadapter" value="MySql - HMS"/>
+	<query language="SQL"><![CDATA[SELECT * FROM staff]]></query>
+	<field name="staff_id" class="java.lang.String">
+		<property name="com.jaspersoft.studio.field.name" value="staff_id"/>
+		<property name="com.jaspersoft.studio.field.label" value="staff_id"/>
+		<property name="com.jaspersoft.studio.field.tree.path" value="staff"/>
+	</field>
+	<field name="name" class="java.lang.String">
+		<property name="com.jaspersoft.studio.field.name" value="name"/>
+		<property name="com.jaspersoft.studio.field.label" value="name"/>
+		<property name="com.jaspersoft.studio.field.tree.path" value="staff"/>
+	</field>
+	<field name="email" class="java.lang.String">
+		<property name="com.jaspersoft.studio.field.name" value="email"/>
+		<property name="com.jaspersoft.studio.field.label" value="email"/>
+		<property name="com.jaspersoft.studio.field.tree.path" value="staff"/>
+	</field>
+	<field name="phone" class="java.lang.Integer">
+		<property name="com.jaspersoft.studio.field.name" value="phone"/>
+		<property name="com.jaspersoft.studio.field.label" value="phone"/>
+		<property name="com.jaspersoft.studio.field.tree.path" value="staff"/>
+	</field>
+	<field name="role" class="java.lang.String">
+		<property name="com.jaspersoft.studio.field.name" value="role"/>
+		<property name="com.jaspersoft.studio.field.label" value="role"/>
+		<property name="com.jaspersoft.studio.field.tree.path" value="staff"/>
+	</field>
+	<field name="hire_date" class="java.sql.Date">
+		<property name="com.jaspersoft.studio.field.name" value="hire_date"/>
+		<property name="com.jaspersoft.studio.field.label" value="hire_date"/>
+		<property name="com.jaspersoft.studio.field.tree.path" value="staff"/>
+	</field>
+	<background splitType="Stretch"/>
+	<title height="79" splitType="Stretch">
+		<element kind="staticText" uuid="d4d0f5b8-c975-4481-957b-b8ef4b3e5a69" x="110" y="30" width="374" height="30" forecolor="#164BF7" fontName="Algerian" fontSize="22.0" bold="true" hTextAlign="Center">
+			<text><![CDATA[Hotel MANAGEMENT SYSTEM]]></text>
+		</element>
+	</title>
+	<pageHeader height="35" splitType="Stretch">
+		<element kind="staticText" uuid="939d908f-13a1-4ccd-8b15-dafcb3e43314" x="240" y="0" width="140" height="30" fontSize="16.0" bold="true">
+			<text><![CDATA[Staff Report]]></text>
+		</element>
+	</pageHeader>
+	<columnHeader height="61" splitType="Stretch">
+		<element kind="staticText" uuid="0dde94ec-b772-4885-b3e1-da80dcb9dba8" x="480" y="10" width="60" height="24" bold="true">
+			<text><![CDATA[Hire Date]]></text>
+		</element>
+		<element kind="staticText" uuid="ee72db69-9f90-4008-befb-45dac502589d" x="380" y="10" width="60" height="24" bold="true">
+			<text><![CDATA[Role]]></text>
+		</element>
+		<element kind="staticText" uuid="4f4c3151-fa53-4a24-b08b-2320622a1acc" x="280" y="10" width="60" height="24" bold="true">
+			<text><![CDATA[Phine]]></text>
+		</element>
+		<element kind="staticText" uuid="68f7ff7d-5186-4654-b689-f8abf1ca3c09" x="180" y="10" width="60" height="24" bold="true">
+			<text><![CDATA[Email]]></text>
+		</element>
+		<element kind="staticText" uuid="39cb2ec0-d4c6-4f2d-8862-36619a5acd8a" x="80" y="10" width="60" height="24" bold="true">
+			<text><![CDATA[Name]]></text>
+		</element>
+		<element kind="staticText" uuid="683c6e0b-bb49-438b-a4ad-e67accc2fffd" x="0" y="10" width="30" height="24" bold="true">
+			<text><![CDATA[ID]]></text>
+		</element>
+		<element kind="line" uuid="c7ce1c01-f85d-4d85-a11d-1b766c3eeb3e" x="-10" y="47" width="569" height="1"/>
+	</columnHeader>
+	<detail>
+		<band height="57" splitType="Stretch">
+			<element kind="textField" uuid="8d1a1079-9041-4689-a1df-a105eaa5781c" x="0" y="10" width="60" height="30">
+				<expression><![CDATA[$F{staff_id}]]></expression>
+			</element>
+			<element kind="textField" uuid="68f78d03-e277-48c4-b65f-da9f8dc22d00" x="80" y="10" width="70" height="30">
+				<expression><![CDATA[$F{name}]]></expression>
+			</element>
+			<element kind="textField" uuid="80b9da70-20a3-41b9-a948-dc407334f2d9" x="180" y="10" width="70" height="30">
+				<expression><![CDATA[$F{email}]]></expression>
+			</element>
+			<element kind="textField" uuid="3d6d5e93-24f4-49b6-9daa-ebe867896fb2" x="380" y="10" width="70" height="30">
+				<expression><![CDATA[$F{role}]]></expression>
+			</element>
+			<element kind="textField" uuid="763c9628-5cf6-40b4-93e6-6178f1d3c1fe" x="280" y="10" width="70" height="30">
+				<expression><![CDATA[$F{phone}]]></expression>
+			</element>
+			<element kind="textField" uuid="2dc529da-bc6e-4846-8753-be576660dc0b" x="480" y="10" width="70" height="30">
+				<expression><![CDATA[$F{hire_date}]]></expression>
+			</element>
+		</band>
+	</detail>
+	<columnFooter height="45" splitType="Stretch"/>
+	<pageFooter height="54" splitType="Stretch">
+		<element kind="staticText" uuid="551f3250-4b60-4f54-a52a-426579d9ae00" x="240" y="12" width="100" height="30" forecolor="#F72420" fontSize="16.0" bold="true">
+			<text><![CDATA[Thank You!]]></text>
+		</element>
+	</pageFooter>
+	<summary height="42" splitType="Stretch"/>
+</jasperReport>

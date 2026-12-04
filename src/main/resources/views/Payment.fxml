@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="568.0" prefWidth="977.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="lk.ijse.hms77.controller.PaymentController">
+   <children>
+      <StackPane prefHeight="49.0" prefWidth="977.0" style="-fx-background-color: #546E7A;">
+         <children>
+            <Text fill="#fbf5f5" strokeType="OUTSIDE" strokeWidth="0.0" text="Payment Management">
+               <font>
+                  <Font name="Arial Bold" size="18.0" />
+               </font>
+            </Text>
+            <Button fx:id="mainMenuBtn" mnemonicParsing="false" onAction="#clickMainMenuBtn" prefHeight="30.0" prefWidth="100.0" style="-fx-background-color: #2c3e50; -fx-background-radius: 8px; -fx-cursor: hand;" text="Main Menu" textFill="WHITE" StackPane.alignment="CENTER_LEFT">
+               <font>
+                  <Font name="System Bold" size="12.0" />
+               </font>
+               <StackPane.margin>
+                  <Insets left="10.0" />
+               </StackPane.margin>
+            </Button>
+         </children>
+      </StackPane>
+      <AnchorPane layoutX="195.0" layoutY="88.0" prefHeight="241.0" prefWidth="617.0" style="-fx-background-color: dbeafe; -fx-background-radius: 10px;">
+         <children>
+            <VBox layoutX="33.0" layoutY="15.0" prefHeight="49.0" prefWidth="171.0">
+               <children>
+                  <Text strokeType="OUTSIDE" strokeWidth="0.0" text="Payment ID" />
+                  <TextField fx:id="paymentIdTextField" onKeyPressed="#pressSearchPayment" prefHeight="26.0" prefWidth="182.0" style="-fx-border-color: #2563Eb;" />
+               </children>
+            </VBox>
+            <VBox layoutX="216.0" layoutY="14.0" prefHeight="49.0" prefWidth="171.0">
+               <children>
+                  <Text strokeType="OUTSIDE" strokeWidth="0.0" text="Reservation ID" />
+                  <TextField fx:id="reservationIdTextField" prefHeight="26.0" prefWidth="182.0" style="-fx-border-color: #2563Eb;" />
+               </children>
+            </VBox>
+            <VBox layoutX="33.0" layoutY="74.0" prefHeight="49.0" prefWidth="171.0">
+               <children>
+                  <Text strokeType="OUTSIDE" strokeWidth="0.0" text="Payment Amount" />
+                  <TextField fx:id="paymentAmountTextField" prefHeight="26.0" prefWidth="182.0" style="-fx-border-color: #2563Eb;" />
+               </children>
+            </VBox>
+            <VBox layoutX="216.0" layoutY="74.0" prefHeight="49.0" prefWidth="171.0">
+               <children>
+                  <Text strokeType="OUTSIDE" strokeWidth="0.0" text="Payment Status" />
+                  <TextField fx:id="paymentStatusTextField" prefHeight="26.0" prefWidth="182.0" style="-fx-border-color: #2563Eb;" />
+               </children>
+            </VBox>
+            <HBox alignment="CENTER" layoutX="130.0" layoutY="194.0" prefHeight="36.0" prefWidth="355.0">
+               <children>
+                  <Button fx:id="paymentSaveBtn" mnemonicParsing="false" onAction="#clickSavePaymentBtn" prefHeight="36.0" prefWidth="68.0" style="-fx-background-color: #2563Eb; -fx-background-radius: 10px; -fx-cursor: hand;" text="Save" textFill="WHITE">
+                     <HBox.margin>
+                        <Insets bottom="2.0" left="2.0" right="2.0" top="2.0" />
+                     </HBox.margin>
+                  </Button>
+                  <Button fx:id="paymentUpdateBtn" mnemonicParsing="false" onAction="#clickUpdatePaymentBtn" prefHeight="36.0" prefWidth="68.0" style="-fx-background-color: green; -fx-background-radius: 10px; -fx-cursor: hand;" text="Update" textFill="WHITE">
+                     <HBox.margin>
+                        <Insets bottom="2.0" left="2.0" right="2.0" top="2.0" />
+                     </HBox.margin>
+                  </Button>
+                  <Button fx:id="paymentDeleteBtn" mnemonicParsing="false" onAction="#clickDeletePaymentBtn" prefHeight="36.0" prefWidth="68.0" style="-fx-background-color: red; -fx-background-radius: 10px; -fx-cursor: hand;" text="Delete" textFill="WHITE">
+                     <HBox.margin>
+                        <Insets bottom="2.0" left="2.0" right="2.0" top="2.0" />
+                     </HBox.margin>
+                  </Button>
+                  <Button fx:id="paymentResetBtn" mnemonicParsing="false" onAction="#clickResetPaymentBtn" prefHeight="36.0" prefWidth="68.0" style="-fx-background-color: yellow; -fx-background-radius: 10px; -fx-cursor: hand;" text="Reset" textFill="#ff7b00">
+                     <HBox.margin>
+                        <Insets bottom="2.0" left="2.0" right="2.0" top="2.0" />
+                     </HBox.margin>
+                  </Button>
+                  <Button fx:id="paymentPrintBtn" mnemonicParsing="false" onAction="#clickPrintPaymentBtn" prefHeight="36.0" prefWidth="68.0" style="-fx-background-color: purple; -fx-background-radius: 10px; -fx-cursor: hand;" text="Print" textFill="WHITE">
+                     <HBox.margin>
+                        <Insets bottom="2.0" left="2.0" right="2.0" top="2.0" />
+                     </HBox.margin>
+                  </Button>
+               </children>
+            </HBox>
+            <VBox layoutX="398.0" layoutY="14.0" prefHeight="49.0" prefWidth="171.0">
+               <children>
+                  <Text strokeType="OUTSIDE" strokeWidth="0.0" text="Staff ID" />
+                  <TextField fx:id="staffIdTextField1" prefHeight="26.0" prefWidth="182.0" style="-fx-border-color: #2563Eb;" />
+               </children>
+            </VBox>
+            <VBox layoutX="398.0" layoutY="74.0" prefHeight="49.0" prefWidth="171.0">
+               <children>
+                  <Text strokeType="OUTSIDE" strokeWidth="0.0" text="Payment Method" />
+                  <TextField fx:id="paymentMethodTextField" prefHeight="26.0" prefWidth="182.0" style="-fx-border-color: #2563Eb;" />
+               </children>
+            </VBox>
+            <VBox layoutX="33.0" layoutY="134.0" prefHeight="49.0" prefWidth="171.0">
+               <children>
+                  <Text strokeType="OUTSIDE" strokeWidth="0.0" text="Payment Date" />
+                  <TextField fx:id="paymentDateTextField" prefHeight="26.0" prefWidth="182.0" promptText="yyyy-MM-dd" style="-fx-border-color: #2563Eb;" />
+               </children>
+            </VBox>
+         </children>
+      </AnchorPane>
+      <Text layoutX="228.0" layoutY="78.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Add New Payment">
+         <font>
+            <Font name="System Bold" size="14.0" />
+         </font>
+      </Text>
+      <AnchorPane layoutX="176.0" layoutY="334.0" prefHeight="279.0" prefWidth="826.0">
+         <children>
+            <TableView fx:id="tablePayment" layoutX="-77.0" layoutY="14.0" onMouseClicked="#clickTablePayment" prefHeight="178.0" prefWidth="818.0" style="-fx-border-color: #2563Eb;">
+               <columns>
+                  <TableColumn fx:id="columnPaymentId" prefWidth="97.99995422363281" text="Payment ID" />
+                  <TableColumn fx:id="columnReservationId" prefWidth="104.6666259765625" text="Reservation ID" />
+                  <TableColumn fx:id="columnStaffId" prefWidth="108.0" text="Staff ID" />
+                  <TableColumn fx:id="columnAmount" prefWidth="107.3333740234375" text="Amount" />
+                  <TableColumn fx:id="columnStatus" prefWidth="143.33331298828125" text="Status" />
+                  <TableColumn fx:id="columnMethod" prefWidth="128.6666259765625" text="Method" />
+                  <TableColumn fx:id="columnDate" prefWidth="126.0" text="Date" />
+               </columns>
+            </TableView>
+         </children>
+      </AnchorPane>
+   </children>
+</AnchorPane>

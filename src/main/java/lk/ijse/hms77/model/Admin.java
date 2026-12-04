@@ -10,7 +10,7 @@ public class Admin {
     public Admin(){
     
     }
-
+    
     public Admin(String adminId, String name, String email, int phone, String role){
         this.adminId = adminId;
         this.name = name;
@@ -18,7 +18,7 @@ public class Admin {
         this.phone = phone;
         this.role = role;
     }
-
+    
     public String getAdminId() {
         return adminId;
     }

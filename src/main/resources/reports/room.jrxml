@@ -1,0 +1,97 @@
+<!-- Created with Jaspersoft Studio version 7.0.8.final using JasperReports Library version 7.0.8-6f896111  -->
+<jasperReport name="room" language="java" pageWidth="595" pageHeight="842" columnWidth="555" leftMargin="20" rightMargin="20" topMargin="20" bottomMargin="20" uuid="11d39214-fd53-4c7e-ab83-af43714fbb3c">
+	<property name="com.jaspersoft.studio.data.sql.tables" value=""/>
+	<property name="com.jaspersoft.studio.data.defaultdataadapter" value="MySql - HMS"/>
+	<query language="SQL"><![CDATA[SELECT * FROM room]]></query>
+	<field name="room_id" class="java.lang.String">
+		<property name="com.jaspersoft.studio.field.name" value="room_id"/>
+		<property name="com.jaspersoft.studio.field.label" value="room_id"/>
+		<property name="com.jaspersoft.studio.field.tree.path" value="room"/>
+	</field>
+	<field name="room_number" class="java.lang.Integer">
+		<property name="com.jaspersoft.studio.field.name" value="room_number"/>
+		<property name="com.jaspersoft.studio.field.label" value="room_number"/>
+		<property name="com.jaspersoft.studio.field.tree.path" value="room"/>
+	</field>
+	<field name="room_type" class="java.lang.String">
+		<property name="com.jaspersoft.studio.field.name" value="room_type"/>
+		<property name="com.jaspersoft.studio.field.label" value="room_type"/>
+		<property name="com.jaspersoft.studio.field.tree.path" value="room"/>
+	</field>
+	<field name="price" class="java.math.BigDecimal">
+		<property name="com.jaspersoft.studio.field.name" value="price"/>
+		<property name="com.jaspersoft.studio.field.label" value="price"/>
+		<property name="com.jaspersoft.studio.field.tree.path" value="room"/>
+	</field>
+	<field name="description" class="java.lang.String">
+		<property name="com.jaspersoft.studio.field.name" value="description"/>
+		<property name="com.jaspersoft.studio.field.label" value="description"/>
+		<property name="com.jaspersoft.studio.field.tree.path" value="room"/>
+	</field>
+	<field name="status" class="java.lang.String">
+		<property name="com.jaspersoft.studio.field.name" value="status"/>
+		<property name="com.jaspersoft.studio.field.label" value="status"/>
+		<property name="com.jaspersoft.studio.field.tree.path" value="room"/>
+	</field>
+	<background splitType="Stretch"/>
+	<title height="79" splitType="Stretch">
+		<element kind="staticText" uuid="6717db86-6a4b-46fd-8e87-64e0b30e7a2d" x="110" y="30" width="374" height="30" forecolor="#164BF7" fontName="Algerian" fontSize="22.0" bold="true" hTextAlign="Center">
+			<text><![CDATA[Hotel MANAGEMENT SYSTEM]]></text>
+		</element>
+	</title>
+	<pageHeader height="37" splitType="Stretch">
+		<element kind="staticText" uuid="8fc79f57-3fce-4883-bc09-690ab0ed118b" x="220" y="2" width="140" height="30" fontSize="16.0" bold="true">
+			<text><![CDATA[Room Report]]></text>
+		</element>
+	</pageHeader>
+	<columnHeader height="56" splitType="Stretch">
+		<element kind="staticText" uuid="bf71ac60-5e7f-4c9f-aa03-c9d2e4973fb1" x="180" y="10" width="60" height="24" bold="true">
+			<text><![CDATA[Type]]></text>
+		</element>
+		<element kind="staticText" uuid="8fa1dce6-a724-4415-b99e-cc784989d5cf" x="380" y="10" width="60" height="24" bold="true">
+			<text><![CDATA[Description]]></text>
+		</element>
+		<element kind="staticText" uuid="05a2091d-e840-480f-baa4-8fccfe139af3" x="0" y="10" width="30" height="24" bold="true">
+			<text><![CDATA[ID]]></text>
+		</element>
+		<element kind="staticText" uuid="b8004e47-f832-4db0-bccc-e5ddb4bbbf22" x="80" y="10" width="60" height="24" bold="true">
+			<text><![CDATA[Number]]></text>
+		</element>
+		<element kind="staticText" uuid="ca090b35-1b24-46d1-b17b-9950402a641a" x="480" y="10" width="60" height="24" bold="true">
+			<text><![CDATA[Status]]></text>
+		</element>
+		<element kind="staticText" uuid="daddf88b-6314-4bdb-9357-90369c044e9a" x="280" y="10" width="60" height="24" bold="true">
+			<text><![CDATA[Price]]></text>
+		</element>
+		<element kind="line" uuid="1333a570-4efb-4ca0-b1b6-422ee2d1ebb9" x="-10" y="47" width="569" height="1"/>
+	</columnHeader>
+	<detail>
+		<band height="58" splitType="Stretch">
+			<element kind="textField" uuid="7c5088de-4ec4-4945-9029-690ca251e100" x="0" y="10" width="60" height="30">
+				<expression><![CDATA[$F{room_id}]]></expression>
+			</element>
+			<element kind="textField" uuid="9d965500-8070-4cc3-b4d0-3dc5a1b58269" x="80" y="10" width="60" height="30">
+				<expression><![CDATA[$F{room_number}]]></expression>
+			</element>
+			<element kind="textField" uuid="e9503a96-e71d-4334-b834-761a42b4bbff" x="180" y="10" width="60" height="30">
+				<expression><![CDATA[$F{room_type}]]></expression>
+			</element>
+			<element kind="textField" uuid="df54775f-51e4-4e7b-9967-d7a76f52d61a" x="280" y="10" width="60" height="30">
+				<expression><![CDATA[$F{price}]]></expression>
+			</element>
+			<element kind="textField" uuid="2731c243-658b-4cca-82e6-f58c537e7b40" x="380" y="10" width="60" height="30">
+				<expression><![CDATA[$F{description}]]></expression>
+			</element>
+			<element kind="textField" uuid="ca6de822-46e7-4c58-827f-9a415b7628e4" x="480" y="10" width="60" height="30">
+				<expression><![CDATA[$F{status}]]></expression>
+			</element>
+		</band>
+	</detail>
+	<columnFooter height="45" splitType="Stretch"/>
+	<pageFooter height="54" splitType="Stretch">
+		<element kind="staticText" uuid="e5db24e5-6d08-41bf-a994-5b3453c98743" x="230" y="12" width="110" height="30" forecolor="#FC1D19" fontSize="16.0" bold="true">
+			<text><![CDATA[Thank You!]]></text>
+		</element>
+	</pageFooter>
+	<summary height="42" splitType="Stretch"/>
+</jasperReport>

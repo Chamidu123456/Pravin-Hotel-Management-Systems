@@ -1,0 +1,86 @@
+<!-- Created with Jaspersoft Studio version 7.0.8.final using JasperReports Library version 7.0.8-6f896111  -->
+<jasperReport name="inventory" language="java" pageWidth="595" pageHeight="842" columnWidth="555" leftMargin="20" rightMargin="20" topMargin="20" bottomMargin="20" uuid="a2e71f88-2a63-4c98-af49-08ed7458ee1d">
+	<property name="com.jaspersoft.studio.data.sql.tables" value=""/>
+	<property name="com.jaspersoft.studio.data.defaultdataadapter" value="MySql - HMS"/>
+	<query language="SQL"><![CDATA[SELECT * FROM inventory]]></query>
+	<field name="inventory_id" class="java.lang.String">
+		<property name="com.jaspersoft.studio.field.name" value="inventory_id"/>
+		<property name="com.jaspersoft.studio.field.label" value="inventory_id"/>
+		<property name="com.jaspersoft.studio.field.tree.path" value="inventory"/>
+	</field>
+	<field name="staff_id" class="java.lang.String">
+		<property name="com.jaspersoft.studio.field.name" value="staff_id"/>
+		<property name="com.jaspersoft.studio.field.label" value="staff_id"/>
+		<property name="com.jaspersoft.studio.field.tree.path" value="inventory"/>
+	</field>
+	<field name="item_name" class="java.lang.String">
+		<property name="com.jaspersoft.studio.field.name" value="item_name"/>
+		<property name="com.jaspersoft.studio.field.label" value="item_name"/>
+		<property name="com.jaspersoft.studio.field.tree.path" value="inventory"/>
+	</field>
+	<field name="status" class="java.lang.String">
+		<property name="com.jaspersoft.studio.field.name" value="status"/>
+		<property name="com.jaspersoft.studio.field.label" value="status"/>
+		<property name="com.jaspersoft.studio.field.tree.path" value="inventory"/>
+	</field>
+	<field name="quantity" class="java.lang.Integer">
+		<property name="com.jaspersoft.studio.field.name" value="quantity"/>
+		<property name="com.jaspersoft.studio.field.label" value="quantity"/>
+		<property name="com.jaspersoft.studio.field.tree.path" value="inventory"/>
+	</field>
+	<background splitType="Stretch"/>
+	<title height="79" splitType="Stretch">
+		<element kind="staticText" uuid="30184050-a19a-4618-a5f7-59d96ad4e246" x="110" y="30" width="374" height="30" forecolor="#164BF7" fontName="Algerian" fontSize="22.0" bold="true" hTextAlign="Center">
+			<text><![CDATA[Hotel MANAGEMENT SYSTEM]]></text>
+		</element>
+	</title>
+	<pageHeader height="37" splitType="Stretch">
+		<element kind="staticText" uuid="e31206a7-52f2-43a4-ab1b-0be44eb68c63" x="220" y="2" width="140" height="30" fontSize="16.0" bold="true">
+			<text><![CDATA[Inventory Report]]></text>
+		</element>
+	</pageHeader>
+	<columnHeader height="61" splitType="Stretch">
+		<element kind="staticText" uuid="bf5efebd-64ed-45e4-b67f-058ea4a91940" x="450" y="10" width="60" height="24" bold="true">
+			<text><![CDATA[Quantity]]></text>
+		</element>
+		<element kind="staticText" uuid="786eb6cf-1473-4e57-87b7-63a9504fa4b9" x="350" y="10" width="60" height="24" bold="true">
+			<text><![CDATA[Status]]></text>
+		</element>
+		<element kind="staticText" uuid="eb5b6e33-05d3-4229-a36c-a7f389307da4" x="250" y="10" width="60" height="24" bold="true">
+			<text><![CDATA[Name]]></text>
+		</element>
+		<element kind="staticText" uuid="fea7ea48-6731-4064-bd4c-fb5b67201073" x="150" y="10" width="60" height="24" bold="true">
+			<text><![CDATA[Staff ID]]></text>
+		</element>
+		<element kind="staticText" uuid="73928243-a199-442b-9083-95a25d0254a0" x="50" y="10" width="60" height="24" bold="true">
+			<text><![CDATA[Inventory ID]]></text>
+		</element>
+		<element kind="line" uuid="b06b381e-21ab-48ee-a742-f38243d7d115" x="0" y="47" width="549" height="1"/>
+	</columnHeader>
+	<detail>
+		<band height="57" splitType="Stretch">
+			<element kind="textField" uuid="e1f9049c-107f-4842-b4fe-039237a9efec" x="50" y="10" width="60" height="30">
+				<expression><![CDATA[$F{inventory_id}]]></expression>
+			</element>
+			<element kind="textField" uuid="a43f69f1-9a5a-4507-998a-f172c891a187" x="150" y="10" width="60" height="30">
+				<expression><![CDATA[$F{staff_id}]]></expression>
+			</element>
+			<element kind="textField" uuid="4f9814b2-413d-4ea9-b270-a52a282a061b" x="250" y="10" width="60" height="30">
+				<expression><![CDATA[$F{item_name}]]></expression>
+			</element>
+			<element kind="textField" uuid="97a63b91-554b-4e95-b3cc-66c8266614c7" x="350" y="10" width="60" height="30">
+				<expression><![CDATA[$F{status}]]></expression>
+			</element>
+			<element kind="textField" uuid="9f904c8c-4f53-4033-bff4-766b1cedcfde" x="450" y="10" width="60" height="30">
+				<expression><![CDATA[$F{quantity}]]></expression>
+			</element>
+		</band>
+	</detail>
+	<columnFooter height="45" splitType="Stretch"/>
+	<pageFooter height="54" splitType="Stretch">
+		<element kind="staticText" uuid="356df89d-bfd2-4821-b57f-e3d43106c20f" x="210" y="12" width="140" height="30" forecolor="#EB2723" fontSize="16.0" bold="true">
+			<text><![CDATA[Thank You!]]></text>
+		</element>
+	</pageFooter>
+	<summary height="42" splitType="Stretch"/>
+</jasperReport>

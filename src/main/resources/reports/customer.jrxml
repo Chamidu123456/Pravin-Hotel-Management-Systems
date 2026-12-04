@@ -1,0 +1,108 @@
+<!-- Created with Jaspersoft Studio version 7.0.8.final using JasperReports Library version 7.0.8-6f896111  -->
+<jasperReport name="customer" language="java" pageWidth="595" pageHeight="842" columnWidth="555" leftMargin="20" rightMargin="20" topMargin="20" bottomMargin="20" uuid="e284253d-606e-490a-9212-b52cbfcad10b">
+	<property name="com.jaspersoft.studio.data.sql.tables" value=""/>
+	<property name="com.jaspersoft.studio.data.defaultdataadapter" value="MySql - HMS"/>
+	<query language="SQL"><![CDATA[SELECT * FROM customer]]></query>
+	<field name="customer_id" class="java.lang.String">
+		<property name="com.jaspersoft.studio.field.name" value="customer_id"/>
+		<property name="com.jaspersoft.studio.field.label" value="customer_id"/>
+		<property name="com.jaspersoft.studio.field.tree.path" value="customer"/>
+	</field>
+	<field name="name" class="java.lang.String">
+		<property name="com.jaspersoft.studio.field.name" value="name"/>
+		<property name="com.jaspersoft.studio.field.label" value="name"/>
+		<property name="com.jaspersoft.studio.field.tree.path" value="customer"/>
+	</field>
+	<field name="email" class="java.lang.String">
+		<property name="com.jaspersoft.studio.field.name" value="email"/>
+		<property name="com.jaspersoft.studio.field.label" value="email"/>
+		<property name="com.jaspersoft.studio.field.tree.path" value="customer"/>
+	</field>
+	<field name="phone" class="java.lang.Integer">
+		<property name="com.jaspersoft.studio.field.name" value="phone"/>
+		<property name="com.jaspersoft.studio.field.label" value="phone"/>
+		<property name="com.jaspersoft.studio.field.tree.path" value="customer"/>
+	</field>
+	<field name="address" class="java.lang.String">
+		<property name="com.jaspersoft.studio.field.name" value="address"/>
+		<property name="com.jaspersoft.studio.field.label" value="address"/>
+		<property name="com.jaspersoft.studio.field.tree.path" value="customer"/>
+	</field>
+	<field name="nic_number" class="java.lang.String">
+		<property name="com.jaspersoft.studio.field.name" value="nic_number"/>
+		<property name="com.jaspersoft.studio.field.label" value="nic_number"/>
+		<property name="com.jaspersoft.studio.field.tree.path" value="customer"/>
+	</field>
+	<field name="nic_type" class="java.lang.String">
+		<property name="com.jaspersoft.studio.field.name" value="nic_type"/>
+		<property name="com.jaspersoft.studio.field.label" value="nic_type"/>
+		<property name="com.jaspersoft.studio.field.tree.path" value="customer"/>
+	</field>
+	<background splitType="Stretch"/>
+	<title height="79" splitType="Stretch">
+		<element kind="staticText" uuid="ce4963e5-6e0a-4a2b-97b8-6f851dbd4fd7" x="110" y="30" width="374" height="30" forecolor="#164BF7" fontName="Algerian" fontSize="22.0" bold="true" hTextAlign="Center">
+			<text><![CDATA[Hotel MANAGEMENT SYSTEM]]></text>
+		</element>
+	</title>
+	<pageHeader height="35" splitType="Stretch">
+		<element kind="staticText" uuid="b1d13a1b-8c1f-458a-b7f4-00b512dac9f3" x="220" y="2" width="140" height="30" fontSize="16.0" bold="true">
+			<text><![CDATA[Customer Report]]></text>
+		</element>
+	</pageHeader>
+	<columnHeader height="67" splitType="Stretch">
+		<element kind="staticText" uuid="988cf179-d1c9-4dcd-ad54-5692ac594fec" x="10" y="10" width="30" height="24" bold="true">
+			<text><![CDATA[ID]]></text>
+		</element>
+		<element kind="staticText" uuid="87a4adcd-b042-4ce4-8030-8366f196a0d6" x="80" y="10" width="60" height="24" bold="true">
+			<text><![CDATA[Name]]></text>
+		</element>
+		<element kind="staticText" uuid="b2c2e395-5de2-492e-b806-9eff661e0e3c" x="170" y="10" width="60" height="24" bold="true">
+			<text><![CDATA[Email]]></text>
+		</element>
+		<element kind="staticText" uuid="f5420ebc-c31c-43d7-8861-165163caa70a" x="267" y="10" width="60" height="24" bold="true">
+			<text><![CDATA[Phone]]></text>
+		</element>
+		<element kind="staticText" uuid="213b362d-5aca-4228-9fa1-4cfb5ac5fd83" x="350" y="10" width="60" height="24" bold="true">
+			<text><![CDATA[Address]]></text>
+		</element>
+		<element kind="staticText" uuid="15182b91-a563-4a93-b4be-8ed78b24af51" x="430" y="10" width="60" height="24" bold="true">
+			<text><![CDATA[NIC NO]]></text>
+		</element>
+		<element kind="staticText" uuid="8f6920c2-7e32-4bf3-9c96-7eb96a05c7d4" x="510" y="10" width="60" height="24" bold="true">
+			<text><![CDATA[NIC Type]]></text>
+		</element>
+		<element kind="line" uuid="bde31fd1-4163-47e5-bc1e-27f555113531" x="0" y="46" width="559" height="1"/>
+	</columnHeader>
+	<detail>
+		<band height="56" splitType="Stretch">
+			<element kind="textField" uuid="22f5fdde-ce01-410f-8018-01d193b4df06" x="10" y="10" width="58" height="30">
+				<expression><![CDATA[$F{customer_id}]]></expression>
+			</element>
+			<element kind="textField" uuid="f082d296-b082-4a35-a25b-625c47cb7bbe" x="80" y="10" width="58" height="30">
+				<expression><![CDATA[$F{name}]]></expression>
+			</element>
+			<element kind="textField" uuid="751f6136-e7aa-4497-8111-599893dbdee3" x="170" y="10" width="58" height="30">
+				<expression><![CDATA[$F{email}]]></expression>
+			</element>
+			<element kind="textField" uuid="aec36b11-060a-4e92-91ed-29f3fe614546" x="267" y="10" width="58" height="30">
+				<expression><![CDATA[$F{phone}]]></expression>
+			</element>
+			<element kind="textField" uuid="236b9c15-03fe-4f7f-bf8c-a8c2dab07bd6" x="350" y="10" width="58" height="30">
+				<expression><![CDATA[$F{address}]]></expression>
+			</element>
+			<element kind="textField" uuid="b1314a25-70ad-4067-acd6-fd53252a2504" x="430" y="10" width="58" height="30">
+				<expression><![CDATA[$F{nic_number}]]></expression>
+			</element>
+			<element kind="textField" uuid="adb7eba8-6b01-4b5c-b34e-836bf8796c57" x="510" y="10" width="58" height="30">
+				<expression><![CDATA[$F{nic_type}]]></expression>
+			</element>
+		</band>
+	</detail>
+	<columnFooter height="45" splitType="Stretch"/>
+	<pageFooter height="54" splitType="Stretch">
+		<element kind="staticText" uuid="fe64a705-3a7e-4903-86ef-602cc86ef074" x="240" y="10" width="100" height="30" forecolor="#E00D31" fontSize="16.0" bold="true">
+			<text><![CDATA[Thank You!]]></text>
+		</element>
+	</pageFooter>
+	<summary height="42" splitType="Stretch"/>
+</jasperReport>

@@ -6,21 +6,21 @@ public class Customer {
     private String email;
     private int phone;
     private String address;
-    private int idNumber;
-    private String idType;
+    private String nic_number;
+    private String nic_type;
     
     public Customer(){
         
     }
 
-    public Customer(String customerId, String name, String email, int phone, String address, int idNumber, String idType) {
+    public Customer(String customerId, String name, String email, int phone, String address, String nic_number, String nic_type) {
         this.customerId = customerId;
         this.name = name;
         this.email = email;
         this.phone = phone;
         this.address = address;
-        this.idNumber = idNumber;
-        this.idType = idType;
+        this.nic_number = nic_number;
+        this.nic_type = nic_type;
     }
 
     public String getCustomerId() {
@@ -63,26 +63,32 @@ public class Customer {
         this.address = address;
     }
 
-    public int getIdNumber() {
-        return idNumber;
+    public String getNic_number() {
+        return nic_number;
     }
 
-    public void setIdNumber(int idNumber) {
-        this.idNumber = idNumber;
+    public void setNic_number(String nic_number) {
+        this.nic_number = nic_number;
     }
 
-    public String getIdType() {
-        return idType;
+    public String getNic_type() {
+        return nic_type;
     }
 
-    public void setIdType(String idType) {
-        this.idType = idType;
+    public void setNic_type(String nic_type) {
+        this.nic_type = nic_type;
     }
 
     @Override
     public String toString() {
-        return "Customer{" + "customerId=" + customerId + ", name=" + name + ", email=" + email + ", phone=" + phone + ", address=" + address + ", idNumber=" + idNumber + ", idType=" + idType + '}';
+        return "Customer{" + "customerId=" + customerId + ", name=" + name + ", email=" + email + ", phone=" + phone + ", address=" + address + ", nic_number=" + nic_number + ", nic_type=" + nic_type + '}';
     }
+    
+    
+    
+    
+
+   
 }
 
 
