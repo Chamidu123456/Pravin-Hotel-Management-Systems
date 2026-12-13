@@ -13,6 +13,14 @@ import javafx.scene.control.Button;
 import javafx.scene.control.ButtonType;
 import javafx.stage.Stage;
 
+import javafx.scene.control.Label;
+import lk.ijse.hms77.db.DBConnection;
+
+import java.sql.Connection;
+import java.sql.PreparedStatement;
+import java.sql.ResultSet;
+import java.sql.SQLException;
+
 public class HomeController {
     @FXML
     private Button customerNavBtn;
@@ -47,13 +55,17 @@ public class HomeController {
     @FXML
     private Button staffNavBtn;
     
+    @FXML private Label totalCustomersLabel;
+    @FXML private Label totalStaffLabel;
+    @FXML private Label totalRoomsLabel;
+    @FXML private Label availableRoomsLabel;
+    
     @FXML
     private void initialize() {
+        loadTotals();
         
     }
-
-   
-
+    
     @FXML
     void navigateToCustomers(ActionEvent event) {
         navigateTo(event, "/views/Customer.fxml", "Customers");
@@ -155,6 +167,44 @@ public class HomeController {
         alert.show();
     }
     
-        
+    private static final String AVAILABLE_STATUS = "Available";
     
+    private void loadTotals() {
+        totalCustomersLabel.setText(countRows("customer"));
+        totalStaffLabel.setText(countRows("staff"));
+        totalRoomsLabel.setText(count("SELECT COUNT(*) FROM room"));
+        availableRoomsLabel.setText(count(
+            "SELECT COUNT(*) FROM room WHERE LOWER(TRIM(status)) = LOWER(?)",
+            AVAILABLE_STATUS));
+    }
+
+    private String countRows(String table) {
+        try {
+            Connection conn = DBConnection.getInstance().getConnection();
+            try (PreparedStatement ps = conn.prepareStatement("SELECT COUNT(*) FROM " + table);
+             ResultSet rs = ps.executeQuery()) {
+                return rs.next() ? String.valueOf(rs.getInt(1)) : "0";
+            }
+        }catch (SQLException e) {
+            e.printStackTrace();
+            return "-";
+        }
+    }
+    
+    private String count(String sql, String... params) {
+        try {
+            Connection conn = DBConnection.getInstance().getConnection();
+            try (PreparedStatement ps = conn.prepareStatement(sql)) {
+                for (int i = 0; i < params.length; i++) {
+                    ps.setString(i + 1, params[i]);
+                }
+                try (ResultSet rs = ps.executeQuery()) {
+                    return rs.next() ? String.valueOf(rs.getInt(1)) : "0";
+                }
+            }
+        } catch (SQLException e) {
+            e.printStackTrace();
+            return "-";
+        }
+    }      
 }
