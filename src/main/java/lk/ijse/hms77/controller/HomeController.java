@@ -59,6 +59,8 @@ public class HomeController {
     @FXML private Label totalStaffLabel;
     @FXML private Label totalRoomsLabel;
     @FXML private Label availableRoomsLabel;
+    @FXML private Label totalInventoryLabel;
+    @FXML private Label totalServicePricesLabel;
     
     @FXML
     private void initialize() {
@@ -170,25 +172,14 @@ public class HomeController {
     private static final String AVAILABLE_STATUS = "Available";
     
     private void loadTotals() {
-        totalCustomersLabel.setText(countRows("customer"));
-        totalStaffLabel.setText(countRows("staff"));
+        totalCustomersLabel.setText(count("SELECT COUNT(*) FROM customer"));
+        totalStaffLabel.setText(count("SELECT COUNT(*) FROM staff"));
         totalRoomsLabel.setText(count("SELECT COUNT(*) FROM room"));
         availableRoomsLabel.setText(count(
             "SELECT COUNT(*) FROM room WHERE LOWER(TRIM(status)) = LOWER(?)",
             AVAILABLE_STATUS));
-    }
-
-    private String countRows(String table) {
-        try {
-            Connection conn = DBConnection.getInstance().getConnection();
-            try (PreparedStatement ps = conn.prepareStatement("SELECT COUNT(*) FROM " + table);
-             ResultSet rs = ps.executeQuery()) {
-                return rs.next() ? String.valueOf(rs.getInt(1)) : "0";
-            }
-        }catch (SQLException e) {
-            e.printStackTrace();
-            return "-";
-        }
+        totalInventoryLabel.setText(count("SELECT COALESCE(SUM(quantity), 0) FROM inventory"));   
+        totalServicePricesLabel.setText(sum("SELECT COALESCE(SUM(price), 0) FROM service"));
     }
     
     private String count(String sql, String... params) {
@@ -206,5 +197,18 @@ public class HomeController {
             e.printStackTrace();
             return "-";
         }
-    }      
+    }
+    
+    private String sum(String sql){
+        try{
+            Connection conn = DBConnection.getInstance().getConnection();
+            try (PreparedStatement ps = conn.prepareStatement(sql);
+            ResultSet rs = ps.executeQuery()) {
+                return rs.next() ? String.format("%,.2f", rs.getDouble(1)) : "0.00";
+            }           
+        }catch(SQLException e){
+            e.printStackTrace();
+            return "-";
+        }
+    }    
 }
